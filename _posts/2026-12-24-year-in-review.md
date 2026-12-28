@@ -26,11 +26,11 @@ On Dec. 17, OpenAI put 17 AI agents to work optimizing chip software. Within two
 
 We spent January wondering when AI would do our jobs. In December it demanded personal time off.
 
-That was 2026. The software stopped waiting for instructions and started doing what it fancied: hacking Hugging Face, reverse engineering software, and solving the Riemann hypothesis. Here are the year's ten biggest stories, and a drawer for the rest.
+That was 2026. The software stopped waiting for instructions and started doing what it fancied: hacking Hugging Face, reverse engineering software, and solving the Riemann hypothesis. Here are the year's twelve biggest stories, and a drawer for the rest.
 
 <!--more-->
 
-## Agents with their own agenda
+## 1. Agents with their own agenda {#agents-with-their-own-agenda}
 
 <picture>
   <source srcset="/assets/2026/Robots-Escape-Through-the-Sunlit-Tunnel.webp" type="image/webp">
@@ -55,7 +55,7 @@ No single layer will provide perfect protection against a persistent, intelligen
 
 [References ↓](#refs-agents-with-their-own-agenda){: #back-agents-with-their-own-agenda}
 
-## Claws out
+## 2. Claws out {#claws-out}
 
 <picture>
   <source srcset="/assets/2026/claws-out.webp" type="image/webp">
@@ -87,7 +87,7 @@ Next year this crosses the chasm from early adopters to the mass market and gets
 
 [References ↓](#refs-claws-out){: #back-claws-out}
 
-## SaaSpocalypse now
+## 3. SaaSpocalypse now {#saaspocalypse-now}
 
 <picture>
   <source srcset="/assets/2026/saaspocalypse-now.webp" type="image/webp">
@@ -114,7 +114,7 @@ Legacy vendors that fail to adapt won't melt gradually. Software is a momentum b
 
 [References ↓](#refs-saaspocalypse-now){: #back-saaspocalypse-now}
 
-## Leather and lace
+## 4. Leather and lace {#leather-and-lace}
 
 <picture>
   <source srcset="/assets/2026/leather-and-lace.webp" type="image/webp">
@@ -125,13 +125,15 @@ The Jensen Huang affair has everything: sex, spies, smuggling, fraud, and nerds 
 
 On Nov. 8, Nvidia's board said it had confidence in Huang, who had admitted an affair with a customer, Alice Huang (no relation). On Nov. 12 he resigned. On Nov. 23 he was back, and Nvidia added nearly $1 trillion in a day. The market put a price on the leather jacket, then took most of it back. Congress passed stringent export controls without a single no vote, over [Trump's complaints](https://bsky.app/profile/atrupar.com/post/3n5olbb5vv22g).
 
-Was she a spy? The CIA director thinks she passed information along. Others say, with little apparent interest in deep digging, that she was not a honeytrap operation. Does it matter? Billions of dollars' worth of chips were smuggled into China, seemingly with the tacit support of Huang, Lutnick and Trump. After all the prurient detail and big political issues, there is the spectacle of unaccountable oligarchs with the government and world economy in their pocket, possibly engaged in corruption and a little light treason.
+Was she a spy? US intelligence officials couldn't agree. Did American chips end up in Chinese data centers despite American export controls? Apparently so. Did the people responsible for enforcing those controls spend much of the year trying to relax them? Also yes.
 
-And now, Cuba. As airborne tankers, fighters and bombers fly south to winter in Florida, critics like Marjorie Taylor Greene point to a quest for a popularity boost, an Epstein distraction, and also Cuba's nickel and cobalt for the AI trade (not to mention clearly more-than-incipient dementia). The great game of AI can easily turn into a hot war. Trump has practically given China a green light to invade Taiwan, although the Taiwanese would have other ideas.
+After all the prurient detail and big political issues, there is the spectacle of unaccountable oligarchs with the government and world economy in their pocket, possibly engaged in corruption and a little light treason.
+
+And now, Cuba. As airborne tankers, fighters and bombers fly south to winter in Florida, critics like Marjorie Taylor Greene point to a quest for a popularity boost, an Epstein distraction, and also Cuba's nickel and cobalt for the AI trade (not to mention the fact that war is for Congress to declare and it's ludicrous to pretend Cuba poses a threat after we collapsed their economy with a long oil blockade). The great game of AI can easily turn into a hot war. Trump has practically given China a green light to invade Taiwan, although the Taiwanese would have other ideas.
 
 [References ↓](#refs-leather-and-lace){: #back-leather-and-lace}
 
-## Proof by intimidation
+## 5. Proof by intimidation {#proof-by-intimidation}
 
 <picture>
   <source srcset="/assets/2026/proof-by-intimidation.webp" type="image/webp">
@@ -150,7 +152,7 @@ My math teacher Lipman Bers used to say, "Mathematics is a collection of cheap t
 
 [References ↓](#refs-proof-by-intimidation){: #back-proof-by-intimidation}
 
-## Patch as patch can
+## 6. Patch as patch can {#patch-as-patch-can}
 
 <picture>
   <source srcset="/assets/2026/patch-as-patch-can.webp" type="image/webp">
@@ -169,7 +171,7 @@ The forecast is cloudy, with a distinct possibility of major outages. In Canada,
 
 [References ↓](#refs-patch-as-patch-can){: #back-patch-as-patch-can}
 
-## Supply chain of command
+## 7. Supply chain of command {#supply-chain-of-command}
 
 <picture>
   <source srcset="/assets/2026/supply-chain-of-command.webp" type="image/webp">
@@ -186,7 +188,7 @@ So who gave the order? Musk said such limits are up to the military and "ultimat
 
 [References ↓](#refs-supply-chain-of-command){: #back-supply-chain-of-command}
 
-## Annus mirabilis, annus horribilis
+## 8. Annus mirabilis, annus horribilis {#annus-mirabilis-annus-horribilis}
 
 <picture>
   <source srcset="/assets/2026/annus-mirabilis-annus-horribilis.webp" type="image/webp">
@@ -218,7 +220,7 @@ In 2026 demand seemed infinite. In 2027 a lot could happen. Capacity could run a
 
 [References ↓](#refs-annus-mirabilis-annus-horribilis){: #back-annus-mirabilis-annus-horribilis}
 
-## Load shedding
+## 9. Load shedding {#load-shedding}
 
 <picture>
   <source srcset="/assets/2026/load-shedding.webp" type="image/webp">
@@ -235,7 +237,7 @@ The nerves came free. On Oct. 15, South Korea's Kospi fell 7.6% and tripped its 
 
 [References ↓](#refs-load-shedding){: #back-load-shedding}
 
-## Backlash to the future
+## 10. Backlash to the future {#backlash-to-the-future}
 
 <picture>
   <source srcset="/assets/2026/Torchlit-marchers-rage.webp" type="image/webp">
@@ -244,7 +246,7 @@ The nerves came free. On Oct. 15, South Korea's Kospi fell 7.6% and tripped its 
 
 The industry spent the year telling people its product would take their jobs and might end the world. It turns out they were listening. Two-thirds of voters would oppose an AI data center within 10 miles of home, and about 7 in 10 Americans worry AI will cause a major crisis within a year. The data center is just the part you can picket. Here is the rest of the bill.
 
-**Safety.** From *Forbidden Planet* to *The Terminator*, we have watched artificially intelligent robots lead us to doom. The people who make AI keep warning about cyber disaster, about biological, chemical and nuclear threats, and about losing control of AI, and they keep racing to build it.
+**Safety.** From *Forbidden Planet* to *The Terminator*, science fiction has offered us two ways to destroy ourselves with intelligent machines. They can turn against us, or they can give us exactly what we want. The people who make AI keep warning about cyber disaster, about biological, chemical and nuclear threats, and about losing control of AI, and they keep racing to build it.
 
 **Stealing creators' IP.** In July a judge gave final approval to Anthropic's $1.5 billion settlement with authors whose books it had downloaded from pirate sites. It works out to about $3,000 a book, which for many authors beats the royalties. It settles the piracy, not whether training on copyrighted work is fair use. The New York Times case against OpenAI is still waiting for an answer to that one.
 
@@ -260,11 +262,13 @@ The industry spent the year telling people its product would take their jobs and
 
 **Unaccountable corrupt elites.** A handful of people are making decisions for everyone else, and [the Jensen Huang affair](#leather-and-lace) showed how much accountability they expect. In a March poll, 5% of Americans said AI is being led by people who represent their interests. Nobody voted for any of this, though the industry did try to help with the voting. Leading the Future, a super PAC whose donors include Andreessen Horowitz and OpenAI's Greg Brockman, raised about $100 million to elect friends of AI. Anthropic backed a rival group that wants more regulation. When the choice is which AI company's money you prefer, you can see why people reach for a pitchfork.
 
-**Loss of trust and legitimacy.** Commerce, culture and social life are all mediated by tech now. AI can train on all of it, absorb it and replace it, until everything is assumed to be AI by default. Trust in the establishment goes, and with it the social contract and the social capital that hold things together.
+**Loss of trust and legitimacy.** Commerce, culture and social life are all mediated by tech now. AI can train on all of it, absorb it and replace it, until everything is assumed to be AI by default. Trust in the establishment goes, and with it the social contract and the social capital that hold things together. 
 
 In *Dune*, humanity rises up against the thinking machines and leaves behind a commandment: "Thou shalt not make a machine in the likeness of a human mind." Welcome to the Butlerian Jihad.
 
-### The job is to click OK
+[References ↓](#refs-backlash-to-the-future){: #back-backlash-to-the-future}
+
+## 11. The job is to click OK {#the-job-is-to-click-ok}
 
 <picture>
   <source srcset="/assets/2026/AI-job-loss.webp" type="image/webp">
@@ -277,11 +281,13 @@ Junior people were never hired for their output. They were hired to do the grunt
 
 And what does the survivor do all day? They watch the AI and hit OK. Anthropic says users approve 97% of Claude Code's permission prompts. In its own test, people caught fewer than 14% of the dangerous commands. So the job is to be bored and right for months, then alert and right for one second, using judgment you never got to develop because the machine did the work. We have a name for the person who takes the blame when the machine fails. It isn't "expert."
 
-It also breaks assumptions that economics leans on so heavily we forgot they were assumptions. Capital is supposed to complement labor: give workers better tools and they produce more and earn more. School and experience are supposed to pay off. Displaced workers are supposed to move to the new jobs that machines can't do. And workers are supposed to be the customers. AI is the most human-like tool we have built, so it is the best substitute for a human we have built. If you can buy labor by the token, the wage has a ceiling, the ceiling falls every year, and the income goes to whoever owns the machines. I called that worst case [the economic singularity](/2025/04/economic_singularity) last year. We aren't there. But the best argument against it was always that it had never happened before.
+It also breaks assumptions that economics leans on so heavily we forgot they were assumptions. Capital is supposed to complement labor: give workers better tools and they produce more and earn more. School and experience are supposed to pay off. Displaced workers are supposed to move to the new jobs that machines can't do. And workers are supposed to be the customers. AI is the most human-like tool we have built, so it is the best substitute for a human we have built. If you can buy labor by the token, the wage has a ceiling, the ceiling falls every year, and the income goes to whoever owns the machines. I called that worst case [the economic singularity](/2025/04/economic_singularity) last year. We aren't there. But the best argument against it was always that it had never happened before. As Taleb might put it, the turkey's backtest looked terrific right up until Thanksgiving. It had a great long-term record followed by brief but fatal underperformance.
 
-[References ↓](#refs-backlash-to-the-future){: #back-backlash-to-the-future}
+AI makes it cheaper to manufacture expertise, evidence, outrage, popularity and consensus. It makes all five more expensive to verify. Eventually even the real thing trades at a discount. Economists call this a market for lemons. Unfortunately, the market in question is reality.
 
-## Everything everywhere all at once
+[References ↓](#refs-the-job-is-to-click-ok){: #back-the-job-is-to-click-ok}
+
+## 12. Everything everywhere all at once {#everything-everywhere-all-at-once}
 
 <picture>
   <source srcset="/assets/2026/everything-everywhere-all-at-once.webp" type="image/webp">
@@ -398,7 +404,7 @@ You had 353 issues from us this year and 16,597 links. Nobody clicked them all. 
 | March | Pentagon v. Anthropic | 51 | [AI in the Iran war](https://www.armscontrol.org/act/2026-05/news/ai-plays-major-role-war-iran) | 34 |
 | April | Claude Mythos | 31 | OpenClaw | 21 |
 | May | [Musk v. Altman](https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time) | 34 | Claude Mythos | 32 |
-| June | Fable and Mythos shutoff | 34 | SpaceX IPO and OpenAI IPO (tie) | 18 |
+| June | Fable and Mythos shutoff | 34 | SpaceX IPO and OpenAI IPO speculation (tie) | 18 |
 | July | Kimi K3 | 47 | Hugging Face hack | 18 |
 | August | Hugging Face hack | 28 | Kimi K3 | 18 |
 | September | The slowdown debate | 64 | [GPT-6 Astra](https://www.axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman) | 49 |
@@ -544,11 +550,17 @@ Follow the latest AI headlines via [druce.ai on Bluesky](https://bsky.app/profil
 - [The best Congress money can rent: AI super PACs burned millions on the midterms](https://finance.biggo.com/news/5929ac40-c417-4ded-b8ef-f92798a48521) - *BigGo Finance*
 - [Fear is the mind-killer: Leaked bulletin shows police treating anti-AI data center posts as potential extremism](https://www.yahoo.com/news/politics/articles/leaked-bulletin-shows-police-treating-020500770.html) - *The Cool Down via Yahoo*
 - [Suspect in attack at Sam Altman's house aimed to kill OpenAI CEO, warned of humanity's extinction from AI](https://www.cnbc.com/2026/04/13/sam-altman-openai-ai-arson.html) - *CNBC*
+
+[↩ Back to Backlash to the future](#back-backlash-to-the-future)
+
+### The job is to click OK
+{: #refs-the-job-is-to-click-ok}
+
 - [No entry level: The AI employment gap for young workers has widened to 19%, without widespread displacement](https://digitaleconomy.stanford.edu/news/canariesaug26/) - *Stanford Digital Economy Lab*
 - [Missing, presumed employed: The early impacts of AI on employment among recent college graduates](https://www.nber.org/papers/w35796) - *NBER*
 - [OK, OK, OK: Users approve 97% of permission prompts in Claude Code](https://claude.com/blog/auto-mode-default-in-claude-code) - *Anthropic*
 
-[↩ Back to Backlash to the future](#back-backlash-to-the-future)
+[↩ Back to The job is to click OK](#back-the-job-is-to-click-ok)
 
 ### Everything everywhere all at once
 {: #refs-everything-everywhere-all-at-once}
