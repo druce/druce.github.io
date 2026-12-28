@@ -53,7 +53,7 @@ These integrations let you make templates, so you can create a keyboard shortcut
 ## Level 3 - Templates and Single-Prompt Apps
 
 - Develop your own [custom GPT](https://help.openai.com/en/articles/8554397-creating-a-gpt), with a single prompt and some data. Upload a document or knowledge base and set up your own retrieval-augmented generation to make a question-answering chatbot and talk to your knowledge base.
-- Develop an app that applies a prompt using a template using Jupyter or a Python script. For instance, here I ask ChatGPT to [copy-edit a blog post](https://github.com/druce/AInewsbot/blob/main/CopyEdit.ipynb) and show markup of the before and after. 
+- Develop an app that applies a prompt using a template using Jupyter or a Python script. For instance, here I ask ChatGPT to [copy-edit a blog post](https://github.com/druce/AInewsbot/blob/915e692a6e3c702fb1c21c587419c863cbf7a5d3/CopyEdit.ipynb) and show markup of the before and after. 
 - Use [LangChain](https://python.langchain.com/v0.1/docs/use_cases/) for different workflows. Try different LLM models like Google Gemini and Claude Sonnet through the API.
 - Create a one-turn agent that [uses tools](https://python.langchain.com/v0.1/docs/use_cases/tool_use/), picks the right tool and applies it, or have an agent write some SQL or Python code and run it, cautiously.
 - If you've been using an app for a while to perform sentiment analysis or other classification, and you have some good data, you can [fine-tune a model](https://platform.openai.com/docs/guides/fine-tuning) on that data for better performance.
@@ -67,7 +67,7 @@ These integrations let you make templates, so you can create a keyboard shortcut
 	- Ask [RunwayML](https://runwayml.com/) to make some video clips from pictures of that news event.
 	- Combine them all to make a music video, like the one at the bottom of this page.
     - If you have multiple APIs that integrate with e.g. [Zapier](https://zapier.com/) or [Workato](https://www.workato.com/), or if you can code with Python or ask Github Copilot to do it for you, you can write a program which takes the initial input description of the current event, and runs the entire pipeline end-to-end.
-- Or [here is a notebook](https://github.com/druce/AInewsbot/blob/main/AInewsbot_langgraph.ipynb) ([video walk-through](https://www.youtube.com/watch?v=9Y_uLVaugWM)) that will:
+- Or [here is a notebook](https://github.com/druce/AInewsbot/blob/91e165452760546da02ef2c437e2f6eb711cde5c/AInewsbot_langgraph.ipynb) ([video walk-through](https://www.youtube.com/watch?v=9Y_uLVaugWM)) that will:
 	- Retrieve front pages of tech news.
 	- Use ChatGPT to categorize headlines as about AI or not.
 	- Use ChatGPT to extract topics from the headlines.
