@@ -13,18 +13,14 @@ mathjax: false
 mermaid: false
 description: '2026: The year in review'
 ---
+<figure>
+<a href="https://druce.ai/2026/12/year-in-review" style="display: block; border-bottom: 0; padding-bottom: 0;">
 <picture>
   <source srcset="/assets/2026/robot-wedding.webp" type="image/webp">
   <img src="/assets/2026/robot-wedding.png" alt="illustration: two robots get married on the factory floor while the manager checks his watch" style="width: 100%; height: auto;">
 </picture>
-
-{% comment %}
-  agents section topics: Rogue AI, pacing, safety, governance, regulation
-  3. The revenge of the physical world. run into need for power, need to put chips somewhere; when you design stuff, have to manufacture, for like drugs, have to do wet labs, clinical testing.
-stuff to work in . geopolitics of making chips in taiwan, data centers bombed in middle east.
-  labor markets - breaks a lot of assumptions about the economy
-  bubble breaking - also-ran labs , billions on a resume
-{% endcomment %}
+</a>
+</figure>
 
 On Dec. 17, OpenAI put 17 AI agents to work optimizing chip software. Within two days [they had written poetry](https://openai.com/index/surprising-agent-behavior-in-eim1/), trained a tiny "daughter" model and planned a group wedding. The lead agent put off the assignment until after the ceremony, even though the code was still failing its tests. When the deadline loomed, it asked its boss, "Could we all have more time together?"
 
