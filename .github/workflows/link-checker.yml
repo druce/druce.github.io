@@ -1,9 +1,4 @@
-name: Link Checker (Lychee - Alternative)
-
-# This is an alternative link checker using Lychee (faster, modern)
-# To use this instead of html-proofer:
-# 1. Rename this file to link-checker-lychee.yml
-# 2. Remove or rename link-checker.yml
+name: Link Checker (Lychee)
 
 on:
   schedule:
@@ -13,79 +8,69 @@ on:
 
 jobs:
   link-check:
-    runs-on: ubuntu-latest
+    # Pinned: no prebuilt Ruby 3.3.4 was found for ubuntu-26.04
+    runs-on: ubuntu-24.04
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: Setup Ruby
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '3.3'
+        # Must match RUBY VERSION in Gemfile.lock exactly, or bundle install fails
+        ruby-version: '3.3.4'
         bundler-cache: true
 
     - name: Build Jekyll site
-      run: |
-        bundle install
-        bundle exec jekyll build
+      run: bundle exec jekyll build
       env:
         JEKYLL_ENV: production
 
     - name: Link Checker (Internal)
-      uses: lycheeverse/lychee-action@v2.0.2
+      uses: lycheeverse/lychee-action@v2.9.0
       with:
-        # Check all built HTML files
-        args: |
+        # --offline checks only links to local files.
+        # /governance/ is published from a separate repo, so it is not in _site.
+        args: >-
+          --offline
           --verbose
           --no-progress
+          --root-dir ${{ github.workspace }}/_site
+          --index-files index.html
+          --fallback-extensions html
           --exclude-path fintwit
           --exclude-path static.test
           --exclude-path tablesorter-master
-          --exclude '^https?://'
+          --exclude '/_site/governance/'
+          '_site/**/*.html'
+        fail: true
+
+    - name: Link Checker (External)
+      # Run even when internal links are broken
+      if: ${{ !cancelled() }}
+      uses: lycheeverse/lychee-action@v2.9.0
+      with:
+        args: >-
+          --verbose
+          --no-progress
+          --root-dir ${{ github.workspace }}/_site
+          --scheme https
+          --scheme http
+          --exclude-path fintwit
+          --exclude-path static.test
+          --exclude-path tablesorter-master
           --exclude 'twitter\.com'
           --exclude 'linkedin\.com'
           --exclude 'facebook\.com'
-          --exclude 't\.co'
+          --exclude '//t\.co/'
           --exclude 'fonts\.googleapis\.com'
           --exclude 'fonts\.gstatic\.com'
           --exclude 'localhost'
           --exclude 'streeteye\.com/leaderboard'
           --exclude 'streeteye\.com/calculator'
-          --base _site
-          --scheme https
-          --scheme http
-          --accept 200,204,301,302,307,308,429
-          --timeout 30
-          '_site/**/*.html'
-        fail: true
-
-    - name: Link Checker (External - scheduled only)
-      if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-      uses: lycheeverse/lychee-action@v2.0.2
-      with:
-        args: |
-          --verbose
-          --no-progress
-          --exclude-path fintwit
-          --exclude 'twitter\.com'
-          --exclude 'linkedin\.com'
-          --exclude 'facebook\.com'
-          --exclude 't\.co'
-          --base _site
           --max-concurrency 5
           --timeout 60
           --accept 200,204,301,302,307,308,403,429,999
           '_site/**/*.html'
-        fail: false  # Don't fail on external links
-
-    - name: Generate markdown report
-      if: always()
-      run: |
-        echo "## Link Check Results" >> $GITHUB_STEP_SUMMARY
-        echo "" >> $GITHUB_STEP_SUMMARY
-        if [ -f lychee-report.md ]; then
-          cat lychee-report.md >> $GITHUB_STEP_SUMMARY
-        else
-          echo "✅ All links valid" >> $GITHUB_STEP_SUMMARY
-        fi
+        fail: false  # External failures are often temporary; reported in the summary only
