@@ -275,7 +275,9 @@ In *Dune*, humanity rises up against the thinking machines and leaves behind a c
   <img src="/assets/2026/AI-job-loss.png" alt="illustration: a bored office worker looks away while a toy drinking bird in a tie presses a big red OK button, as robots line up for approval holding dynamite and a chainsaw" loading="lazy" style="width: 100%; height: auto;">
 </picture>
 
-Jobs are the big one, and the layoff count misses the point. Stanford researchers find that employment of 22- to 25-year-olds in the most AI-exposed occupations is about 19% below where it would be if it had kept pace with their peers in less exposed jobs. Experienced workers show no such gap. They call it a pattern, not proof that AI did it, and another study found no spike in unemployment among recent graduates this summer that it could pin on AI. But if you wanted to design a slow-motion disaster, it would look like this one. The first thing to go is the job that never gets posted.
+Jobs are the big one. The existential angst that enveloped creatives and writers, and now mathematicians, is coming for all of us. 
+
+A consensus emerged this year that employment effects are real and in the data. But the layoff count misses the point. Stanford researchers find that employment of 22- to 25-year-olds in the most AI-exposed occupations is about 19% below where it would be if it had kept pace with their peers in less exposed jobs. Experienced workers show no such gap. They call it a pattern, not proof that AI did it, and another study found no spike in unemployment among recent graduates this summer that it could pin on AI. But if you wanted to design a slow-motion disaster, it would look like this one. The first thing to go is the job that never gets posted.
 
 Junior people were never hired for their output. They were hired to do the grunt work badly until they became senior people. If the AI does the grunt work, the company saves a salary now and finds out in ten years that nobody knows how anything works. Every firm would like some other firm to do the training.
 
