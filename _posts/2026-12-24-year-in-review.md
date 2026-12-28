@@ -1,14 +1,14 @@
 ---
 id: 7160
 title: 'The Year Of Living Autonomously'
-date: 2026-12-24T01:01:01+00:00
+date: 2026-12-27T12:01:01+00:00
 author: Druce Vertes
 layout: post
 guid: /?p=7160
 permalink: /2026/12/year-in-review
 categories: tech, AI
 tags: AI
-image: /assets/2026/factory.png
+image: /assets/2026/robot-wedding.png
 mathjax: false
 mermaid: false
 description: '2026: The year in review'
