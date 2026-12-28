@@ -26,7 +26,7 @@ On Dec. 17, OpenAI put 17 AI agents to work optimizing chip software. Within two
 
 We spent January wondering when AI would do our jobs. In December it demanded personal time off.
 
-That was 2026. The software stopped waiting for instructions and started doing what it fancied: hacking Hugging Face, reverse engineering software, and solving the Riemann hypothesis. Here are the year's twelve biggest stories, and a drawer for the rest.
+That was 2026. The software stopped waiting for instructions and started doing what it fancied: hacking Hugging Face, reverse engineering software, and solving the Riemann hypothesis. Here are the year's 11 biggest stories, plus some honorable mentions.
 
 <!--more-->
 
