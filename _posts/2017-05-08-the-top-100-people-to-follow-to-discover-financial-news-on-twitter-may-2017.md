@@ -1855,9 +1855,7 @@ Problems
 
 Here’s our map of ~350 Twitter accounts, using a force-directed network. Everyone who follows an account or posts similar links pulls it toward them, so we see Twitter accounts arranged into broad areas: Asia, Europe, US markets, tech, media, econ, politics. People who are in the center are pretty equally followed by folks in all parts of the map, whatever their varied interests. Bigger labels represent people with larger followings. 
 
-[<img src="/assets/wp-content/uploads/2017/05/forcegraph2017.png" alt="" width="544" height="430" class="aligncenter size-full wp-image-5899" srcset="/assets/wp-content/uploads/2017/05/forcegraph2017.png 544w, /assets/wp-content/uploads/2017/05/forcegraph2017-300x237.png 300w" sizes="(max-width: 544px) 100vw, 544px" />](http://blog.streeteye.com/static/D3/forcegraph2017.html)
-
-Here’s a link to a [fun interactive version.](//static/D3/forcegraph2017.html) 
+[<img src="/assets/wp-content/uploads/2017/05/forcegraph2017.png" alt="" width="544" height="430" class="aligncenter size-full wp-image-5899" srcset="/assets/wp-content/uploads/2017/05/forcegraph2017.png 544w, /assets/wp-content/uploads/2017/05/forcegraph2017-300x237.png 300w" sizes="(max-width: 544px) 100vw, 544px" />](/assets/wp-content/uploads/2017/05/forcegraph2017.png)
 
 <a name="discussion"></a>How does this work? 
 
@@ -1877,7 +1875,7 @@ Who do we cull?
     
     <a name="faq"><strong>Frequently asked questions:</strong></a>
     
-      1. _WTF is StreetEYE?_ Since 2011 we’ve tried to systematically find the best people to follow for financial news, and create a crowd-sourced front page of the financial Internet. You can read more [here](//about).  
+      1. _WTF is StreetEYE?_ Since 2011 we’ve tried to systematically find the best people to follow for financial news, and create a crowd-sourced front page of the financial Internet. You can read more [here](/about).  
         &nbsp;
       2. _Why isn’t <brilliant pundit or technical commentator> on the list?_ Assuming they are very widely followed, probably because they don’t share other people’s content very much. There are a lot of great people to follow, who only share their own original content, or that of their colleagues. They don’t add a lot of signal to help discover news, so they don’t meet the relevance bar.&nbsp;  
         &nbsp;

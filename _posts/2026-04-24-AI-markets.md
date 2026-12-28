@@ -7,7 +7,7 @@ layout: post
 guid: /?p=7158
 permalink: /2026/04/ai-markets
 categories: AI
-tags: AI, bitcoin, markets, investing, economics
+tags: AI bitcoin markets investing economics
 image: /assets/2026/ai-trading.png
 mathjax: false
 mermaid: false

@@ -19,7 +19,7 @@ tags:
 
 <!--more-->
 
-Originally Published at [Alpha Architect](alphaarchitect.com):
+Originally Published at [Alpha Architect](https://alphaarchitect.com):
 
 
 [Machine Learning Classification Methods and Factor Investing](https://alphaarchitect.com/2018/12/21/machine-learning-classification-methods-and-factor-investing/)

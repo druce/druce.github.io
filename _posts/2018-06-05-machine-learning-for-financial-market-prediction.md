@@ -20,7 +20,7 @@ tags:
 
 <!--more-->
 
-Originally Published at [Alpha Architect](alphaarchitect.com):
+Originally Published at [Alpha Architect](https://alphaarchitect.com):
 
 
 [Machine Learning for Financial Market Prediction — Time Series Prediction With Sklearn and Keras](https://alphaarchitect.com/2018/06/05/machine-learning-financial-market-prediction-time-series-prediction-sklearn-keras/)

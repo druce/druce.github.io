@@ -19,7 +19,7 @@ tags:
 
 <!--more-->
 
-Originally Published at [Alpha Architect](alphaarchitect.com):
+Originally Published at [Alpha Architect](https://alphaarchitect.com):
 
 
 [Machine Learning for Investors: A Primer](https://alphaarchitect.com/2017/09/27/machine-learning-investors-primer/)

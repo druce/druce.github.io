@@ -19,7 +19,7 @@ tags:
 
 <!--more-->
 
-Originally Published at [Alpha Architect](alphaarchitect.com):
+Originally Published at [Alpha Architect](https://alphaarchitect.com):
 
 
 [Deep Reinforcement Learning For Trading Applications](https://alphaarchitect.com/2020/02/26/reinforcement-learning-for-trading/)

@@ -35,7 +35,7 @@ Without further ado, here’s a map of who we think are the best curators on Twi
 
 The map sorts accounts that are similar/connected. The widely/broadly followed are in the middle, you have a huge chunk of Fed/official related accounts up top, econ types are on the right, a bunch of euro/macro/FX types more toward the top, some tech on the bottom, the pure stock pickers on the left.
 
-Below is the list of the top 100 accounts, ranked using our relevance algorithm, and then the pure centrality score. You can follow the top 50, updated on a regular basis on the [StreetEYE Twitter leaderboard](/leaderboard "StreetEYE Twitter leaderboard"). For a broader list mapped and sorted just by centrality, including all those core financial media accounts, see our [previous post](/2015/04/the-big-graph-of-the-financialmedia-blogosphere/ "Mapping the Financial / Media Twittersphere").
+Below is the list of the top 100 accounts, ranked using our relevance algorithm, and then the pure centrality score. You can follow the top 50, updated on a regular basis on the StreetEYE Twitter leaderboard. For a broader list mapped and sorted just by centrality, including all those core financial media accounts, see our [previous post](/2015/04/the-big-graph-of-the-financialmedia-blogosphere/ "Mapping the Financial / Media Twittersphere").
 
 Please let us know what you think!
 

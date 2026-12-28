@@ -19,7 +19,7 @@ tags:
 
 <!--more-->
 
-Originally Published at [Alpha Architect](alphaarchitect.com):
+Originally Published at [Alpha Architect](https://alphaarchitect.com):
 
 
 [Forecasting US Equity Market Returns with Machine Learning](https://alphaarchitect.com/2020/01/07/forecasting-us-equity-market-returns-using-machine-learning/)

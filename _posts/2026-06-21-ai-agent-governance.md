@@ -7,7 +7,7 @@ layout: post
 guid: /?p=7165
 permalink: /2026/06/ai-agent-governance
 categories: AI
-tags: AI, tech
+tags: AI tech
 image: /assets/2026/pettingzoo.png
 mathjax: false
 mermaid: false

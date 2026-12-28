@@ -23,7 +23,7 @@ Based on this AWS document: [Tutorial: Creating a Cluster with a Fargate Task Us
 
 3) Assume IAM task execution role if needed:
 
-- Create the file `task-execution-assume-role.json` (see [example](task-execution-assume-role.json). Update region as necessary.) 
+- Create the file `task-execution-assume-role.json` (see [example](https://github.com/druce/Pizza/blob/HEAD/task-execution-assume-role.json). Update region as necessary.) 
 
 ```bash
 
@@ -98,8 +98,8 @@ docker push 123412341234.dkr.ecr.us-east-1.amazonaws.com/pizza:latest
 
 8) Start the container:
 
-- Make docker-compose.yml file (see [example](ecs-docker-compose.yml). Specify correct ECR image and region)
-- Make ecs-params.yml file (see [example](ecs-params.yml). Specify correct subnets and security group)
+- Make docker-compose.yml file (see [example](https://github.com/druce/Pizza/blob/HEAD/ecs-docker-compose.yml). Specify correct ECR image and region)
+- Make ecs-params.yml file (see [example](https://github.com/druce/Pizza/blob/HEAD/ecs-params.yml). Specify correct subnets and security group)
 
 ```bash
 
@@ -241,7 +241,7 @@ docker push 123412341234.dkr.ecr.us-east-1.amazonaws.com/pizza:latest
 
 ```
 
-5) Create `docker-compose.yml`. See [new-docker-compose.yml](new-docker-compose.yml), which specifies image: $(FRONTEND_IMG). (or you can hard-code it.) Rename or copy to docker-compose.yml.
+5) Create `docker-compose.yml`. See [new-docker-compose.yml](https://github.com/druce/Pizza/blob/HEAD/new-docker-compose.yml), which specifies image: $(FRONTEND_IMG). (or you can hard-code it.) Rename or copy to docker-compose.yml.
 ```bash
 
 version: "3.8"

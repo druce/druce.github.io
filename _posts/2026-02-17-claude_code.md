@@ -679,7 +679,7 @@ Further reading:
   - [claude.nagdy.me](https://claude.nagdy.me/)
 
 - Best Practices, tips etc.
-  - [https://cc.storyfox.cz/](Cheat sheet)
+  - [Cheat sheet](https://cc.storyfox.cz/)
   - [Claude Code Tips](https://github.com/ykdojo/claude-code-tips)
   - [Roadmap.sh Step-by-Step guide to becoming a Claude Code expert in 2026](https://roadmap.sh/claude-code)
   - [Trail of Bits](https://github.com/trailofbits/claude-code-config)
@@ -687,7 +687,7 @@ Further reading:
 
 - Extensions
   - [Code simplifier](https://x.com/bcherny/status/2009450715081789767)
-  - [Serena](MCP for multi-language LSP, utility tools, JetBrains integration)
+  - [Serena](https://github.com/oraios/serena): MCP for multi-language LSP, utility tools, JetBrains integration
 
 - Blog posts and recent discussion:
 
