@@ -23,7 +23,7 @@ Two diametrically opposing story lines, both true.
 
 In one corner _ [ETFs are making mutual funds obsolete](http://www.marketwatch.com/story/mutual-funds-lose-their-battle-with-etfs-2011-06-08?siteid=rss&rss=1).
 
-In the other corner _ [ETFs are a potential source of systemic risk](http://www.economist.com/node/18864254). Also _ [ETFs _ Worse Than I Thought](http://www.terrysmithblog.com/straight-talking/2011/05/etfs-worse-than-i-thought.html).<!--more-->
+In the other corner _ [ETFs are a potential source of systemic risk](https://web.archive.org/web/20110701022702/http://www.economist.com/node/18864254). Also _ [ETFs _ Worse Than I Thought](https://web.archive.org/web/20110630101722/http://www.terrysmithblog.com/straight-talking/2011/05/etfs-worse-than-i-thought.html).<!--more-->
 
 <div>
   I love ETFs. ETFs have several compelling advantages vs. mutual funds:

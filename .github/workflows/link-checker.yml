@@ -51,6 +51,10 @@ jobs:
       if: ${{ !cancelled() }}
       uses: lycheeverse/lychee-action@v2.9.0
       with:
+        # Accepted codes include paywall, login and bot-challenge responses
+        # (202, 203, 401, 402, 403, 405, 406, 429, 999). The excluded news, journal
+        # and data sites work in a browser but reset or time out for CI requests.
+        # web.archive.org throttles bulk requests; its links were checked when added.
         args: >-
           --verbose
           --no-progress
@@ -69,8 +73,14 @@ jobs:
           --exclude 'localhost'
           --exclude 'streeteye\.com/leaderboard'
           --exclude 'streeteye\.com/calculator'
+          --exclude 'web\.archive\.org'
+          --exclude 'washingtonpost\.com'
+          --exclude 'stlouisfed\.org'
+          --exclude '//(www\.|link\.)?(nature|springer|sciencedirect)\.com'
+          --exclude '//(www\.)?(nasdaq|usnews|newsmax|itv|mckinsey|businesswire)\.com'
+          --exclude '//(www\.)?(charlotteobserver|kansascity|kentucky|mcclatchydc|miamiherald|newsobserver|sacbee)\.com'
           --max-concurrency 5
           --timeout 60
-          --accept 200,204,301,302,307,308,403,429,999
+          --accept 200,202,203,204,301,302,307,308,401,402,403,405,406,429,999
           '_site/**/*.html'
         fail: false  # External failures are often temporary; reported in the summary only

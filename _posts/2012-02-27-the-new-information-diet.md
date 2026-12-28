@@ -44,13 +44,13 @@ So aggregators are becoming more indispensable. But if your professional life de
 
 The other links are major media front pages, most popular pages, and morning rundowns. (A shoutout to Politico’s excellent <a href="http://www.politico.com/morningmoney/" target="_blank">Morning Money column by Ben White</a>.) 
 
-And a little shameless self-promotion for <a href="http://linkfest.com/" target="_blank">Linkfest.com</a> _ our attempt to do for market and financial news what other aggregators above have done for political and tech news. Still a work in progress, but would love to hear what we can do to make it better.
+And a little shameless self-promotion for <a href="https://web.archive.org/web/20120224175249/http://www.linkfest.com/" target="_blank">Linkfest.com</a> _ our attempt to do for market and financial news what other aggregators above have done for political and tech news. Still a work in progress, but would love to hear what we can do to make it better.
 
 **2. The Appetizer: blogs and Instapaper**
 
 When I’m catching up, often I’ll see something that I want to spend some quality time on later _ might be too long or not urgent, just something interesting I want to read later. When that happens, I click ‘Read Later’ to send it to <a href="http://www.instapaper.com/" target="_blank">Instapaper</a>. 
 
-Next, if I have time, is the quick scan of blog headlines. I subscribe to them in <a href="http://www.google.com/reader/view/#overview-page" target="_blank">Google Reader</a>, and scan them on phone/tablet. I might use <a href="http://www.phantomfish.com/byline.html" title="Byline" target="_blank">Byline</a> (iPhone/iPad) or <a href="https://market.android.com/details?id=com.newsrob&#038;hl=en" title="NewsRob" target="_blank">NewsRob</a> (Android). While I’m eating/drinking, on a boring call, or doing other business <cough> might scan the top couple hundred headlines. I don’t usually read them on the mobile device. The ones I want to read later I’ll hit the star, and catch up with them on the Web via the Google Reader site’s Starred Items link.
+Next, if I have time, is the quick scan of blog headlines. I subscribe to them in <a href="http://www.google.com/reader/view/#overview-page" target="_blank">Google Reader</a>, and scan them on phone/tablet. I might use <a href="https://web.archive.org/web/20120210151329/http://www.phantomfish.com/byline.html" title="Byline" target="_blank">Byline</a> (iPhone/iPad) or <a href="https://web.archive.org/web/20111107221129/https://market.android.com/details?id=com.newsrob&amp;hl=en" title="NewsRob" target="_blank">NewsRob</a> (Android). While I’m eating/drinking, on a boring call, or doing other business <cough> might scan the top couple hundred headlines. I don’t usually read them on the mobile device. The ones I want to read later I’ll hit the star, and catch up with them on the Web via the Google Reader site’s Starred Items link.
 
 Before heading out the door, I will always sync Byline / NewsRob, and/or Instapaper, and read cached articles on the commute _ the beauty is they don’t need an Internet connection on the 4 train (this isn’t China, we don’t have Internet in the subways). 
 
@@ -60,11 +60,11 @@ Here is a <a href="/assets/wp-content/uploads/2012/02/google-reader-subscription
 
 **3. Primo Piatto _ Twitter**
 
-Throughout the day, I’ll keep <a href="http://www.tweetdeck.com/" title="TweetDeck" target="_blank">TweetDeck</a> running and keep the headlines in my scan. 
+Throughout the day, I’ll keep <a href="https://web.archive.org/web/20120227223253/http://www.tweetdeck.com/" title="TweetDeck" target="_blank">TweetDeck</a> running and keep the headlines in my scan. 
 
 When you follow the right people, TweetDeck becomes a combination real-time news feed, and party chat room with the most interesting market commentators in the world. 
 
-How do you find people? As a start, you could do worse than look at who <a href="https://twitter.com/#!/TheLinkfest/following" title="@TheLinkfest" target="_blank">@TheLinkfest</a> follows, and the leaderboard of who is hitting the <a href="http://www.linkfest.com/tweeps" title="Linkfest.com leaderboard" target="_blank">Linkfest.com</a> front page (last 2 shameless plugs, I promise). More important, when you find someone who is relevant and timely, watch who they retweet, and who they recommend (sometimes with the #FF ‘Follow Friday’ hashtag you can search for). Even better, just check out Twitter’s list of who they follow. Browser add-ins that let you <a href="http://lifehacker.com/5799854/open-multiple-links-with-a-click-and-a-drag-with-these-browser-add+ons " title="Linkclump / Multi Links" target="_blank">drag a box around a bunch of links and open them all</a> come in handy. 
+How do you find people? As a start, you could do worse than look at who <a href="https://twitter.com/#!/TheLinkfest/following" title="@TheLinkfest" target="_blank">@TheLinkfest</a> follows, and the leaderboard of who is hitting the <a href="https://web.archive.org/web/20120420171752/http://www.linkfest.com/tweeps" title="Linkfest.com leaderboard" target="_blank">Linkfest.com</a> front page (last 2 shameless plugs, I promise). More important, when you find someone who is relevant and timely, watch who they retweet, and who they recommend (sometimes with the #FF ‘Follow Friday’ hashtag you can search for). Even better, just check out Twitter’s list of who they follow. Browser add-ins that let you <a href="http://lifehacker.com/5799854/open-multiple-links-with-a-click-and-a-drag-with-these-browser-add+ons " title="Linkclump / Multi Links" target="_blank">drag a box around a bunch of links and open them all</a> come in handy. 
 
 <a href="http://stocktwits.com/" title="StockTwits" target="_blank">StockTwits</a> is also an awesome online community and tweet reader (is ‘tweet reader’ a thing? it should be). The killer feature for me is, if I see a stock like Apple is acting funny, I can <a href="http://stocktwits.com/symbol/AAPL" target="_blank">search for $AAPL</a> and usually see why. (In a previous life as a buy side analyst I would call up the salesman at the firm that was the axe in the stock, sometimes would get a good answer, sometimes not). Even better, I can upload my whole watch list and see what people are talking about, just with respect to my portfolio. And when I do that I find people to follow, who talk about what I care about, and also know what they’re talking about. As StockTwits improves, it might make a run to replace TweetDeck as my full-time tweet reader. 
 
@@ -74,7 +74,7 @@ More meat and potatoes: a few topic oriented bookmark folders I can open any tim
 
 **5. Vitamins** 
 
-[Chrome Keyword search](http://lifehacker.com/5476033/how-to-set-keyword-bookmarks-in-google-chrome) is my secret weapon. Typing <a href="http://stockcharts.com/h-sc/ui?s=MSFT" target="_blank">‘chart MSFT’</a> in the URL bar will bring up [StockCharts](http://stockcharts.com/h-sc/ui?s=MSFT&p=W&b=3&g=0&id=p33407302522), with all my options for moving averages, overlays, indicators. [‘Stats MSFT’](http://finance.yahoo.com/q/ks?s=MSFT+Key+Statistics) will bring up Yahoo Finance stats. <a href="http://stocktwits.com/symbol/MSFT" title="StockTwits search" target="_blank">‘twits MSFT’</a> will bring up StockTwits chat. Here’s a [bigger list](/assets/wp-content/uploads/2012/02/keywordsearch2.png). Whenever you go to a site, if it has a search box, Chrome will add it to the list, like browser history. You just have to right-click on the URL bar, choose ‘Edit Search Engines,’ and pick keyword shortcuts for your most-used searches.
+[Chrome Keyword search](http://lifehacker.com/5476033/how-to-set-keyword-bookmarks-in-google-chrome) is my secret weapon. Typing <a href="http://stockcharts.com/h-sc/ui?s=MSFT" target="_blank">‘chart MSFT’</a> in the URL bar will bring up [StockCharts](http://stockcharts.com/h-sc/ui?s=MSFT&p=W&b=3&g=0&id=p33407302522), with all my options for moving averages, overlays, indicators. [‘Stats MSFT’](https://web.archive.org/web/20120319134622/http://finance.yahoo.com/q/ks?s=MSFT+Key+Statistics) will bring up Yahoo Finance stats. <a href="http://stocktwits.com/symbol/MSFT" title="StockTwits search" target="_blank">‘twits MSFT’</a> will bring up StockTwits chat. Here’s a [bigger list](/assets/wp-content/uploads/2012/02/keywordsearch2.png). Whenever you go to a site, if it has a search box, Chrome will add it to the list, like browser history. You just have to right-click on the URL bar, choose ‘Edit Search Engines,’ and pick keyword shortcuts for your most-used searches.
 
 **6. Dessert and Snacks**
 
@@ -93,12 +93,12 @@ _We have normality. I repeat, we have normality. Anything you still can’t cope
   * [Memeorandum](http://www.memeorandum.com/)
   * [Techmeme](http://www.techmeme.com)
   * [Hacker News](http://news.ycombinator.com)
-  * [Linkfest.com](http://www.linkfest.com)
+  * [Linkfest.com](https://web.archive.org/web/20120224175249/http://www.linkfest.com/)
   * [FT.com](http://www.ft.com/home/us)
   * [Reuters Business News](http://www.reuters.com/news/archive/businessNews?date=today)
-  * [Bloomberg Most Popular](http://www.bloomberg.com/popular)
+  * [Bloomberg Most Popular](https://web.archive.org/web/20120229202020/http://www.bloomberg.com/popular/)
   * [The Wall Street Journal](http://online.wsj.com/home-page)
-  * [The Slatest](http://slatest.slate.com/index.html)
+  * [The Slatest](https://web.archive.org/web/20120302171012/http://slatest.slate.com/index.html)
   * [Most E-Mailed New York Times Articles](http://www.nytimes.com/most-popular-emailed)
   * [Washington Post](http://www.washingtonpost.com/?reload=true)
   * [Yahoo! News](http://news.yahoo.com)

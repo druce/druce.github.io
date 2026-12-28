@@ -42,7 +42,7 @@ Maybe, over time they’ll have more data and get better at forecasting demand o
 
 3) _There is very limited transparency, and data for riders and drivers to plan ahead._ A fundamental problem with Uber’s surge pricing model is that it is a black box, and seems self-serving to Uber. 
 
-[Even Uber’s exceptional pre-NYE blog](http://blog.uber.com/cheersto2015) was of limited value in providing actionable data about how high the surge was expected to go, beyond don’t travel between 12 and 2. (And they didn’t even provide lip service as to how they were working to get as many drivers as possible on the road to limit the surge, which is tone-deaf).
+[Even Uber’s exceptional pre-NYE blog](https://web.archive.org/web/20150314105036/http://blog.uber.com/cheersto2015) was of limited value in providing actionable data about how high the surge was expected to go, beyond don’t travel between 12 and 2. (And they didn’t even provide lip service as to how they were working to get as many drivers as possible on the road to limit the surge, which is tone-deaf).
 
 When they surge and then drivers sit around doing nothing, either the algorithm is crap, or they are raising prices on a hair-trigger whenever they think they can to maximize revenue, which clearly would be in their financial interest. 
 
@@ -67,7 +67,7 @@ So I think that 1) Uber’s execution, even though outstanding in many respects,
       * (Pipe dream) _Eliminate anticompetitive ToS terms_ _ <strike>let drivers join all services</strike>, allow open APIs for drivers to advertise their availability across multiple services, allow APIs to let riders to check all services from one app. [Edit: I haven’t reviewed the driver agreement-I just assumed Uber would do everything possible to make it as sticky as possible for drivers to switch.]</ul> 
     If you have transparency, rider choice, and no anticompetitive and uber-aggressive tactics, that will go a long way toward improving rider and driver satisfaction. 
     
-    Uber _really_ doesn’t have it together on messaging: see [the Uber-gate fiasco.](http://www.buzzfeed.com/bensmith/uber-executive-suggests-digging-up-dirt-on-journalists#.faJwjzYY9) (Even if Sarah Lacy and Pando have [latched on to the anti-Uber angle](http://pando.com/2012/10/24/travis-shrugged/) and are prone to their own [threatening meltdowns](http://valleywag.gawker.com/pandodailys-threatening-email-meltdown-1149039909), Travis Kalanick can come across as a high-functioning psychopath. [Here’s a balanced discussion](http://www.bothsidesofthetable.com/2014/11/22/in-defense-of-uber-an-unbiased-opinion/), which I think pulls some punches over the narcissistic hacks at Pando.)
+    Uber _really_ doesn’t have it together on messaging: see [the Uber-gate fiasco.](http://www.buzzfeed.com/bensmith/uber-executive-suggests-digging-up-dirt-on-journalists#.faJwjzYY9) (Even if Sarah Lacy and Pando have [latched on to the anti-Uber angle](http://pando.com/2012/10/24/travis-shrugged/) and are prone to their own [threatening meltdowns](https://web.archive.org/web/20150117120927/http://valleywag.gawker.com/pandodailys-threatening-email-meltdown-1149039909), Travis Kalanick can come across as a high-functioning psychopath. [Here’s a balanced discussion](http://www.bothsidesofthetable.com/2014/11/22/in-defense-of-uber-an-unbiased-opinion/), which I think pulls some punches over the narcissistic hacks at Pando.)
     
     You might say this is beating a horse to death, it’s just a friggin’ car service.
     

@@ -13,7 +13,7 @@ medium_post:
 categories: politics
 tags: politics
 ---
-> *There is no racial bigotry here. I do not look down on n\*\*\*\*\*\*s, kikes, wops or greasers. Here, you are all equally worthless. _ [Gunnery Sergeant Francis Hartman](https://www.youtube.com/watch?v=3j3_iPskjxk)*
+> *There is no racial bigotry here. I do not look down on n\*\*\*\*\*\*s, kikes, wops or greasers. Here, you are all equally worthless. _ [Gunnery Sergeant Francis Hartman](https://www.youtube.com/watch?v=78ICiQKdO-Q)*
 
 <!--more-->
 Against my better judgment, here’s a rant about race. 
@@ -24,9 +24,9 @@ This may set off cognitive dissonance that it was a poorly executed experiment, 
 
 No one is immune to acting differently towards people based on their skin color/sex/religion, or any perceived difference. It’s just a matter of degree. Some people perceive stronger distinctions and reflect stronger distinctions in the way they speak and act.
 
-_First degree:_ I inflict, support, desire harm on someone based on the color of their skin. Lynching someone, or calling them the n word, yelling “get out of ‘my’ country”, or wearing “[Kill all whites](http://ewn.co.za/2016/02/11/UCT-investigating-latest-incident-of-racism)” slogans or [killing someone because they’re white](https://en.wikipedia.org/wiki/South_African_farm_attacks).
+_First degree:_ I inflict, support, desire harm on someone based on the color of their skin. Lynching someone, or calling them the n word, yelling “get out of ‘my’ country”, or wearing “[Kill all whites](https://web.archive.org/web/20160303055525/http://ewn.co.za/2016/02/11/UCT-investigating-latest-incident-of-racism)” slogans or [killing someone because they’re white](https://en.wikipedia.org/wiki/South_African_farm_attacks).
 
-_Second degree:_ I assert that I don’t have anything against white/black people, but I am uncomfortable with my daughter marrying one. ‘Sorority racist’ as [Chris Rock](http://jezebel.com/chris-rock-opens-the-oscars-by-proclaiming-that-hollywo-1761863790) calls it.
+_Second degree:_ I assert that I don’t have anything against white/black people, but I am uncomfortable with my daughter marrying one. ‘Sorority racist’ as [Chris Rock](https://web.archive.org/web/20160303103043/http://jezebel.com/chris-rock-opens-the-oscars-by-proclaiming-that-hollywo-1761863790) calls it.
 
 _Third degree:_ I am open toward people of many races in different roles, but I identify as a race, and have subtly different feelings, expectations, reactions, and actions toward people based on race.
 

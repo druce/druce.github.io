@@ -25,7 +25,7 @@ The gist seems to be (gender role trigger warning!) that conservatives want gove
 
 The libertarian ideal of as much economic and personal freedom as possible, consistent with the equal liberty of others, is part of the bedrock on which the USA was founded.
 
-But the purists who believe in the stronger forms of [libertarianism](http://en.wikipedia.org/wiki/Libertarianism) or [objectivism](http://atlassociety.org/objectivism/atlas-university) as a comprehensive, workable political ideology are a bit wacko.
+But the purists who believe in the stronger forms of [libertarianism](http://en.wikipedia.org/wiki/Libertarianism) or [objectivism](https://web.archive.org/web/20150521005834/http://atlassociety.org/objectivism/atlas-university) as a comprehensive, workable political ideology are a bit wacko.
 
 The strong-form libertarian strain goes something like, “Government interventions always make everything worse, therefore there should be no government intervention, except for defense, enforcement of property rights, and policing violent crime. All taxes are violent taking of private property, all other laws are infringing on natural rights and freedom, no one can be required to do anything, and all economic coordination must be based on voluntary cooperation. Free market solutions will spontaneously arise where there is a need for activities traditionally performed by governments.” 
 

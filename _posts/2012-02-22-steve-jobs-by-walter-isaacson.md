@@ -15,7 +15,7 @@ categories:
 tags:
   - tech
 ---
-> *Finally got around to reading the Steve Jobs bio by Walter Isaacson. It’s must read for anyone involved in the tech business. Some slightly less charitable takes: [John Gruber](http://daringfireball.net/2012/02/walter_isaacson_steve_jobs) is all [I Am Disappoint](http://qkme.me/369mz1) there aren’t more insights into the products and strategy. Self-described underemployed writer Maureen Tkacik notes that [Jobs was a Machiavellian liar, exploiter, and control freak](http://blogs.reuters.com/great-debate/2012/02/22/the-book-of-steve-jobs-apple).*
+> *Finally got around to reading the Steve Jobs bio by Walter Isaacson. It’s must read for anyone involved in the tech business. Some slightly less charitable takes: [John Gruber](http://daringfireball.net/2012/02/walter_isaacson_steve_jobs) is all [I Am Disappoint](http://qkme.me/369mz1) there aren’t more insights into the products and strategy. Self-described underemployed writer Maureen Tkacik notes that [Jobs was a Machiavellian liar, exploiter, and control freak](https://web.archive.org/web/20120222224331/http://blogs.reuters.com/great-debate/2012/02/22/the-book-of-steve-jobs-apple/).*
 <!--more-->
 There’s truth to both of those, but the book is a rollicking good read and creditable first draft of history, with some good details about the creation of the iPad, iPhone, iPod. So if that’s the sort of thing you’re into, you’ll be into this.
 
@@ -32,7 +32,7 @@ Parallels to Bill Gates I thought were interesting:
   * Both extremely driven and strong willed from an early age, [drove parents to distraction](http://online.wsj.com/article/SB124061372413054653.html). ([Paul Graham](http://www.paulgraham.com/founders.html) puts determination as the most important determinant of entrepreneurial success)
   * Both had parents who made major concessions to give them opportunities. In Jobs’s case, he was in a tough school, came home and said he wouldn’t go back, and his parents moved to a better school district.
   * Both were not particularly interested in college.
-  * Both had forgiven-but-not-forgotten moments of perceived betrayal with cofounders [Woz](http://www.ibtimes.com/articles/267711/20111215/steve-wozniak-cried-jobs-kept-atari-bonus.htm) and [Paul Allen](http://www.nytimes.com/2011/03/31/technology/31soft.html), which Jobs and Gates conveniently don’t remember quite the same way.
+  * Both had forgiven-but-not-forgotten moments of perceived betrayal with cofounders [Woz](https://web.archive.org/web/20120111171539/http://www.ibtimes.com/articles/267711/20111215/steve-wozniak-cried-jobs-kept-atari-bonus.htm) and [Paul Allen](http://www.nytimes.com/2011/03/31/technology/31soft.html), which Jobs and Gates conveniently don’t remember quite the same way.
 
 Both were pretty successful at getting brilliant people to work with them, for all their perceived shortcomings. 
 

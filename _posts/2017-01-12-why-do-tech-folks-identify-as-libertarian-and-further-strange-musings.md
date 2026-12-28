@@ -17,7 +17,7 @@ tags: politics
 
 ---
 
-> *A hero is someone who understands the responsibility that comes with his freedom. _ [Bob Dylan](http://thinkexist.com/quotation/a_hero_is_someone_who_understands_the/200182.html)*
+> *A hero is someone who understands the responsibility that comes with his freedom. _ [Bob Dylan](https://web.archive.org/web/20170712122619/http://thinkexist.com/quotation/a_hero_is_someone_who_understands_the/200182.html)*
 
 <!--more-->
 
@@ -25,7 +25,7 @@ tags: politics
 Talkin’ ’bout a world  
 Where all is free  
 It just couldn’t be  
-And only a fool would say that _ [Steely Dan](https://www.youtube.com/watch?v=YTt-URVOYos)*
+And only a fool would say that _ [Steely Dan](https://www.youtube.com/watch?v=Hvz0TOm0zgI)*
 
 *Whoever wishes a market to be free, 
 Wants what ne'er was, nor is, nor e'er shall be. [after Alexander Pope](https://www.brainyquote.com/quotes/alexander_pope_140911)*
@@ -38,20 +38,20 @@ But a lot of the people who identify as libertarian take it too far. What gets m
 
 I’ve written ([here](/2011/04/why_i_am_not_a_libertarian/) and [here](/2015/05/why-i-am-not-a-libertarian/)) about why I’m not a fan of more extreme strands of libertarianism. 
 
-If you think the notion of immaculate, spontaneous order is a straw man, oh boy, just go to a Gary Johnson event and hear him questioned about whether it’s OK for the state to issue drivers licenses and speeding tickets. Not to mention debates about whether the [Civil Rights Act of 1964 is a worse infringement on liberty than Jim Crow and segregation](https://beinglibertarian.com/jim-crow-bad-civil-rights-act-worse/), or it’s [moral for the government to tax people to save them from an asteroid impact](http://volokh.com/2011/02/15/asteroid-defense-and-libertarianism/), or whether [parents should have the legal right to not feed kids and let them die](http://rationalwiki.org/wiki/Murray_Rothbard#Ethical_system_and_children). These aren’t just thought experiments to them, the libertarian scene is a hotbed of [non-seriousness to downright kookiness](http://www.weeklystandard.com/un-conventional/article/646419).
+If you think the notion of immaculate, spontaneous order is a straw man, oh boy, just go to a Gary Johnson event and hear him questioned about whether it’s OK for the state to issue drivers licenses and speeding tickets. Not to mention debates about whether the [Civil Rights Act of 1964 is a worse infringement on liberty than Jim Crow and segregation](https://web.archive.org/web/20170705033514/https://beinglibertarian.com/jim-crow-bad-civil-rights-act-worse/), or it’s [moral for the government to tax people to save them from an asteroid impact](http://volokh.com/2011/02/15/asteroid-defense-and-libertarianism/), or whether [parents should have the legal right to not feed kids and let them die](http://rationalwiki.org/wiki/Murray_Rothbard#Ethical_system_and_children). These aren’t just thought experiments to them, the libertarian scene is a hotbed of [non-seriousness to downright kookiness](https://web.archive.org/web/20160811225116/http://www.weeklystandard.com/un-conventional/article/646419).
 
 I like freedom as much or more than most. But the idea that freedom is, in and of itself, a sufficient condition for desirable outcomes for everything has never seemed a compelling, complete theory that can deal with public goods, coordination problems, financial stability, most of the things we consider economic policy. It’s the [‘assume a can opener’](https://en.wikipedia.org/wiki/Assume_a_can_opener) of political ideologies. It just begs the questions, doesn’t answer how should the ‘market’ solve things. Once you give everyone freedom, you still have to design a market system and system of laws to solve social problems, define and assign property rights, decide what gets traded and how<sup><small><a href="#1">1</a></small></sup>.
 
 Policies are market designs. Markets are sophisticated mechanisms, complex social institutions that have highly co-evolved with economic and political frameworks. 
 
-There is no such thing as a pure free market, just as there’s no such thing as a pure human ‘state of nature’. Free markets depend on laws, cultural norms, technology which are like [David Foster Wallace’s water](https://www.youtube.com/watch?v=MZjpihl2pfg). They may seem natural and invisible because we’ve internalized them…but try explaining them to an alien or an uncontacted Amazon tribe. 
+There is no such thing as a pure free market, just as there’s no such thing as a pure human ‘state of nature’. Free markets depend on laws, cultural norms, technology which are like [David Foster Wallace’s water](https://www.youtube.com/watch?v=PhhC_N6Bm_s). They may seem natural and invisible because we’ve internalized them…but try explaining them to an alien or an uncontacted Amazon tribe. 
 
 Laissez-faire is [not even wrong](https://www.theguardian.com/science/2005/sep/19/ideas.g2), it’s not even a thing. Free markets are games created by humans to solve coordination problems. They have to obey natural laws but they don’t exist in a social and cultural vacuum, they are intensely developed to be fit for purpose.
 
 And market designs involve values and choices. Freedom is not the only human value that matters. Policy involves hard tradeoffs between _freedom_, some notion of _effectiveness_, and some notion of _fairness_. Here’s a fancy graph:
 
 [<img src="/assets/wp-content/uploads/2017/01/Capture.png" alt="Venn diagram of ideologies" width="514" height="534" class="aligncenter size-full wp-image-5604" srcset="/assets/wp-content/uploads/2017/01/Capture.png 514w, /assets/wp-content/uploads/2017/01/Capture-289x300.png 289w" sizes="(max-width: 514px) 100vw, 514px" />](/assets/wp-content/uploads/2017/01/Capture.png)  
-([3D version which seemed more logical but turned out pretty hard to read](https://plot.ly/~drucev/110/))
+([3D version which seemed more logical but turned out pretty hard to read](https://web.archive.org/web/20190717010339/https://plot.ly/~drucev/110/))
 
 True, there ain’t no such thing as a free lunch. But also, there ain’t no such thing as a totally free market.
 
@@ -174,7 +174,7 @@ _To suppose that any form of government will secure liberty or happiness without
 </p>
 
 <p>
-  <sup><a name="6">6</a></sup> Case in point: Civil rights. Was <a href="https://beinglibertarian.com/jim-crow-bad-civil-rights-act-worse/">Jim Crow really more tolerable than the Civil Rights Act?</a> Under normal circumstances a law targeting specific groups and specific outcomes, as opposed to universal principles, is bad code. But it’s perverse to deny blacks the right to participate in democracy, enforce a system of segregation by extralegal means and unequal application of the law, and then say that system is less of a cruel insult to freedom than a law that ends it. When that system was maintained in many cases by unequal application of equal laws such as bogus ‘literacy tests’, I fail to see an alternative to mandating reasonable outcomes as a last resort in this sort of extreme situation. It’s hard to do social science without thinking about outcomes; Noble principles and intentions should be eventually be checked against results. It’s called evidence-based policy. Ambrose Bierce said politics is a contest of interests, masquerading as a contest of principles. Better people acknowledge they are fighting for their interests (outcomes), but also think of others and shared principles. The worst sort actually believe they are fighting on principle, and only their opponents are fighting for their own narrow interests. Whatever your ideology, at the end of the day you have to ship code that works.
+  <sup><a name="6">6</a></sup> Case in point: Civil rights. Was <a href="https://web.archive.org/web/20170705033514/https://beinglibertarian.com/jim-crow-bad-civil-rights-act-worse/">Jim Crow really more tolerable than the Civil Rights Act?</a> Under normal circumstances a law targeting specific groups and specific outcomes, as opposed to universal principles, is bad code. But it’s perverse to deny blacks the right to participate in democracy, enforce a system of segregation by extralegal means and unequal application of the law, and then say that system is less of a cruel insult to freedom than a law that ends it. When that system was maintained in many cases by unequal application of equal laws such as bogus ‘literacy tests’, I fail to see an alternative to mandating reasonable outcomes as a last resort in this sort of extreme situation. It’s hard to do social science without thinking about outcomes; Noble principles and intentions should be eventually be checked against results. It’s called evidence-based policy. Ambrose Bierce said politics is a contest of interests, masquerading as a contest of principles. Better people acknowledge they are fighting for their interests (outcomes), but also think of others and shared principles. The worst sort actually believe they are fighting on principle, and only their opponents are fighting for their own narrow interests. Whatever your ideology, at the end of the day you have to ship code that works.
 </p>
 
 <p>

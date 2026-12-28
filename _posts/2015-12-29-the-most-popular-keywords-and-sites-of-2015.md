@@ -32,7 +32,7 @@ Details below. Thanks for coming along on this journey. If you have any comments
 7 [I Had a Baby and Cancer When I Worked at Amazon. This Is My Story](https://medium.com/@jcheiffetz/i-had-a-baby-and-cancer-when-i-worked-at-amazon-this-is-my-story-9eba5eef2976)  
 8 [Inside Hunt & Fish, where beauties trawl for sugar daddies (throw’em back!)](http://nypost.com/2015/01/28/inside-hunt-fish-where-beauties-trawl-for-sugar-daddies/)  
 9 [What The New York Times Didn’t Tell You](https://medium.com/@jaycarney/what-the-new-york-times-didn-t-tell-you-a1128aa78931) (about Amazon)  
-10 [‘Shell-shocked’ CNBC staffers had long flight home](http://money.cnn.com/2015/10/30/media/cnbc-gop-debate-reactions-shellshocked/index.html)
+10 [‘Shell-shocked’ CNBC staffers had long flight home](https://web.archive.org/web/20151222175242/http://money.cnn.com/2015/10/30/media/cnbc-gop-debate-reactions-shellshocked/index.html)
 
 Top domains of 2015
 

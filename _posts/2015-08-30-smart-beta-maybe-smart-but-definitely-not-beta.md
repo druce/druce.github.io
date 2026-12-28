@@ -11,7 +11,7 @@ post-views:
 categories: investing
 tags: investing
 ---
-> [<img src="/assets/wp-content/uploads/2015/08/v8ccqht-300x225.jpg">](https://www.youtube.com/watch?v=lJ0yD-9CDwI)_A donut with no hole, is a danish. [Ty Webb](https://www.youtube.com/watch?v=U264AYBDsME)_
+> [<img src="/assets/wp-content/uploads/2015/08/v8ccqht-300x225.jpg">](https://www.youtube.com/watch?v=U264AYBDsME)_A donut with no hole, is a danish. [Ty Webb](https://www.youtube.com/watch?v=U264AYBDsME)_
 <!--more-->
 > _Live your life as though your every act were to become a universal law. [I. Kant](http://www.brainyquote.com/quotes/authors/i/immanuel_kant.html) _ 
 
@@ -33,7 +33,7 @@ Likewise, the equal weight investor buys a 2% position in Microsoft when it ente
 
 The point is, maybe ‘smart beta’ will help you avoid lunatic bubbles like Cisco in 1999, but there are always other traps it will fall into. The overpriced stock bubble may not be the most persistent or expensive anomaly. (Maybe the worst is to lose money in a bubble, then pay for expensive anti-bubble gimmickry.)
 
-You could get even ‘smarter’ beta, and buy a dividend- or earnings-weighted index. Buy more of the stocks with high earnings or dividend yields, less of the stocks with low earnings or dividend yield. This will overweight cheap stocks. Indeed, I’ve never heard an investor say they prefer to pay higher prices. We’re all value investors, just some of us are willing to pay a little more for growth. An efficient market theorist might say the value premium is a liquidity premium, a small-stock premium, a [60-year-flood premium](http://docslide.us/documents/jeremy-grantham-everything-i-know-about-the-stock-market-2003.html) since the cheap unloved stocks are going to be out of business in a Great Depression scenario (when 20% of companies went out of business). 
+You could get even ‘smarter’ beta, and buy a dividend- or earnings-weighted index. Buy more of the stocks with high earnings or dividend yields, less of the stocks with low earnings or dividend yield. This will overweight cheap stocks. Indeed, I’ve never heard an investor say they prefer to pay higher prices. We’re all value investors, just some of us are willing to pay a little more for growth. An efficient market theorist might say the value premium is a liquidity premium, a small-stock premium, a [60-year-flood premium](https://web.archive.org/web/20160404213212/http://docslide.us/documents/jeremy-grantham-everything-i-know-about-the-stock-market-2003.html) since the cheap unloved stocks are going to be out of business in a Great Depression scenario (when 20% of companies went out of business). 
 
 If earnings-weighted indexes are really just a stealth factor model, you could weight your portfolio based on the best factors you can get paid for, like low price-to-book, high return on invested capital, etc.
 
@@ -67,7 +67,7 @@ Those strategies’ popularity are themselves determined by _[their own equilibr
 
 When you have too few active investors, the returns to active investing go back up. See [Stiglitz and Grossman](https://www.aeaweb.org/aer/top20/70.3.393-408.pdf): If a market is perfectly efficient and prices are arbitrage-free, arbitrageurs don’t get paid and exit the business. If there are no arbitrageurs, prices get out of line. In general, some arbitrageurs get paid, and prices are approximately, but not perfectly efficient. 
 
-If prices get very inefficient, arbitrage capital and talent enters the market. If prices are too perfect, arbitrage capital and talent exits the market. And then maybe even a poor capital allocator like [Donald Trump](http://www.bloombergview.com/articles/2015-09-03/should-donald-trump-have-indexed-) can beat the market.
+If prices get very inefficient, arbitrage capital and talent enters the market. If prices are too perfect, arbitrage capital and talent exits the market. And then maybe even a poor capital allocator like [Donald Trump](https://web.archive.org/web/20150905090514/http://www.bloombergview.com/articles/2015-09-03/should-donald-trump-have-indexed-) can beat the market.
 
 This is worth exploring further, since some investors (astoundingly) make an argument that [increased indexing and herding are bad for active investors.](http://buckinghamadvisor.com/the-incredible-shrinking-alpha/) The argument is that markets are like a poker game, and when dumb money turns to indexing, there are fewer underperforming investors to fleece, and less divergence between good and bad stocks, good and bad strategies.
 
@@ -95,7 +95,7 @@ The indexers are all going to match the performance of the index every single da
 
 _The more herding, the greater the volatility over time, and the more Mr. Active Investor crushes the herd._
 
-Getting past that important aside, and back to our original point, I haven’t seen any ‘smart beta’ fund or ETF that significantly outperforms, after fees, transaction costs, and taxes, including Rob Arnott’s <a href="http://finance.yahoo.com/q?s=PRF" target="_hplink">PRF</a>. None of them have gotten really big or done really well over the long haul. The most popular ‘smart beta’ funds seem <a href="http://www.etf.com/sections/features-and-news/5-most-popular-smart-beta-etfs-year?nopaging=1" target="_hplink">awfully niche or gimmicky</a>. 
+Getting past that important aside, and back to our original point, I haven’t seen any ‘smart beta’ fund or ETF that significantly outperforms, after fees, transaction costs, and taxes, including Rob Arnott’s <a href="https://web.archive.org/web/20150820000543/http://finance.yahoo.com/q?s=prf" target="_hplink">PRF</a>. None of them have gotten really big or done really well over the long haul. The most popular ‘smart beta’ funds seem <a href="http://www.etf.com/sections/features-and-news/5-most-popular-smart-beta-etfs-year?nopaging=1" target="_hplink">awfully niche or gimmicky</a>. 
 
 I could see a place for some ‘smart beta’ funds or ETFs to fill a role in a portfolio, such as the Russell ‘value’ or ‘growth’ to boost those factors, especially when one style or the other is unusually out of favor. As long as you’re aware of the <a href="http://www.reuters.com/article/2015/09/03/markets-stocks-regulations-idUSL1N1182SZ20150903" target="_hplink">liquidity issues</a> and other <a href="/2011/06/etfs-get-off-my-lawn/" target="_hplink">potential pitfalls of ETFs</a>, which didn’t cover themselves with glory amid the recent volatility.
 

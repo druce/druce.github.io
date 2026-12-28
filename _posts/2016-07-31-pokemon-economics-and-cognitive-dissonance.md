@@ -11,7 +11,7 @@ post-views:
 categories: economics
 tags: economics
 ---
-> *There are these two young fish swimming along, and they come across an older fish swimming the other way, who nods at them and says, "Morning, boys, how's the water?" And the two young fish swim on for a bit, and then eventually one of them looks over at the other and goes, “What the hell is water?” [David Foster Wallace](http://bulletin.kenyon.edu/x4280.html)*
+> *There are these two young fish swimming along, and they come across an older fish swimming the other way, who nods at them and says, "Morning, boys, how's the water?" And the two young fish swim on for a bit, and then eventually one of them looks over at the other and goes, “What the hell is water?” [David Foster Wallace](https://web.archive.org/web/20160802231711/http://bulletin.kenyon.edu/x4280.html)*
 <!--more-->
 
 > _A physicist, an engineer, and an economist are stranded on an island with nothing to eat. A can of beans washes ashore. The physicist says, “Let’s build a fire and heat the can, the pressure will make it pop open, and we can eat the beans.” The engineer says, “The can will explode and beans will go everywhere. Let’s smash the can open with a rock.” The economist says, “Lets assume that we have a can-opener…” _ [Original author unknown](http://www3.nd.edu/~jstiver/jokes.htm)_ 
@@ -22,7 +22,7 @@ Do economists really understand the essence of what’s going on in the economy,
 
 The gist: all the money from the digital economy goes to a few people in large companies like Apple and Nintendo, and the rest of the world is in a brutal race to the bottom.
 
-Now, that’s not 100% true…Pokémon Go creator Niantic is a startup, if an unusually [well-heeled and well-financed startup](http://www.recode.net/2016/7/12/12153722/google-niantic-pokemon-go-spin-out).
+Now, that’s not 100% true…Pokémon Go creator Niantic is a startup, if an unusually [well-heeled and well-financed startup](https://www.vox.com/2016/7/12/12153722/google-niantic-pokemon-go-spin-out).
 
 But it feels essentially true. 
 

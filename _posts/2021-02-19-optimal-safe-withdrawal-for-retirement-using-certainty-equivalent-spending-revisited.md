@@ -15,7 +15,7 @@ tags: investing
 
 *Disclaimer: this is not investment advice! For educational purposes only. Past performance may not be representative of future results.*
 
-A few years ago I was researching withdrawal rates for a relative, and I found the [wonderful paper by Bill Bengen on the '4% rule.'](https://www.retailinvestor.org/pdf/Bengen1.pdf) The original 4% rule, subsequently [updated](https://www.amazon.com/Conserving-Client-Portfolios-During-Retirement/dp/0975344838) by Bengen, says that you can invest 50/50 in stocks and bonds, withdraw 4% of your starting portfolio each year of retirement, adjust that number for inflation every year, and in a 30-year retirement, you would never have exhausted your money in any retirement cohort since 1928.
+A few years ago I was researching withdrawal rates for a relative, and I found the [wonderful paper by Bill Bengen on the '4% rule.'](https://web.archive.org/web/20210311221547/https://www.retailinvestor.org/pdf/Bengen1.pdf) The original 4% rule, subsequently [updated](https://www.amazon.com/Conserving-Client-Portfolios-During-Retirement/dp/0975344838) by Bengen, says that you can invest 50/50 in stocks and bonds, withdraw 4% of your starting portfolio each year of retirement, adjust that number for inflation every year, and in a 30-year retirement, you would never have exhausted your money in any retirement cohort since 1928.
 
 Bengen's approach finds the highest withdrawal rate subject to a hard no-shortfall constraint.
 
@@ -143,7 +143,7 @@ Optimizer runtimes, selected optimizers (10 runs, 5000 iterations requested, des
 
 [Code is found here.](https://github.com/druce/swr)
 
-An [online tool allowing you to try out and visualize different rules is here.](http://www.streeteye.com/static/swr/)
+An [online tool allowing you to try out and visualize different rules is here.](https://druce.ai/swr-react/)
 
 Additional research that may be pursued within this framework:
 

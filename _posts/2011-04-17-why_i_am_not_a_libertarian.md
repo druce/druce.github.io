@@ -21,7 +21,7 @@ tags:
   I like the libertarian ideal of as much economic and personal freedom as possible, consistent with the equal liberty of others.
 
 <p style="margin-top: 0px; margin-right: 0px; margin-bottom: 0.75em; margin-left: 0px; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; ">
-  Nevertheless, people who believe in <a href="http://en.wikipedia.org/wiki/Libertarianism">Libertarianism</a>&nbsp;or <a href="http://www.atlassociety.org/objectivism">Objectivism</a>&nbsp;as a practical political ideology are a bit wacko.
+  Nevertheless, people who believe in <a href="http://en.wikipedia.org/wiki/Libertarianism">Libertarianism</a>&nbsp;or <a href="https://web.archive.org/web/20110212221535/http://www.atlassociety.org/objectivism">Objectivism</a>&nbsp;as a practical political ideology are a bit wacko.
 </p>
 
 <p style="margin-top: 0px; margin-right: 0px; margin-bottom: 0.75em; margin-left: 0px; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; ">

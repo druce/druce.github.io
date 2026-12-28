@@ -2681,11 +2681,11 @@ In general, from a given list of users, get a better list by
 
 Iterate a few times, and you get a pretty good list of people to follow.
 
-In the past I’ve generated a graph of the users, and this year I really went ham on it and created [this magnificent beast](http://media.streeteye.com/static/fintwit201901/):
+In the past I’ve generated a graph of the users, and this year I really went ham on it and created [this magnificent beast](https://web.archive.org/web/20190405045131/http://www.streeteye.com/static/fintwit201901/):
 
-[<img src="/assets/wp-content/uploads/2019/01/graph2019.png" alt="" width="476" height="242" class="aligncenter size-full wp-image-6758" srcset="/assets/wp-content/uploads/2019/01/graph2019.png 476w, /assets/wp-content/uploads/2019/01/graph2019-300x153.png 300w" sizes="(max-width: 476px) 100vw, 476px" />](http://media.streeteye.com/static/fintwit201901/)
+[<img src="/assets/wp-content/uploads/2019/01/graph2019.png" alt="" width="476" height="242" class="aligncenter size-full wp-image-6758" srcset="/assets/wp-content/uploads/2019/01/graph2019.png 476w, /assets/wp-content/uploads/2019/01/graph2019-300x153.png 300w" sizes="(max-width: 476px) 100vw, 476px" />](https://web.archive.org/web/20190405045131/http://www.streeteye.com/static/fintwit201901/)
 
-If you [click here](http://media.streeteye.com/static/fintwit201901/) you can explore the graph interactively:
+If you [click here](https://web.archive.org/web/20190405045131/http://www.streeteye.com/static/fintwit201901/) you can explore the graph interactively:
 
   * Roll over and get detailed info on each FinTwit personality
   * Word cloud (roll over)

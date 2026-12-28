@@ -173,7 +173,7 @@ If we do a 3d plot of EV against each player’s strategy with _S_ = 1, we get t
 
 [<img class="aligncenter size-full wp-image-3915" src="/assets/wp-content/uploads/2015/08/poker2.png" alt="poker2" width="542" height="368" srcset="/assets/wp-content/uploads/2015/08/poker2.png 542w, /assets/wp-content/uploads/2015/08/poker2-300x204.png 300w" sizes="(max-width: 542px) 100vw, 542px" />](/assets/wp-content/uploads/2015/08/poker2.png)
 
-Here is an [interactive version](https://plot.ly/~drucev/65.embed) you can explore from various angles by clicking and dragging.
+Here is an [interactive version](https://web.archive.org/web/20161027114005/https://plot.ly/~drucev/65.embed) you can explore from various angles by clicking and dragging.
 
 It’s a saddle anchored in 2 upper corners and 2 lower corners at EV=0.5. The four corners represent pure strategies of 100% aggressive/passive/tight/loose. At the Nash equilibrium of bluff ratio = 0.5 and call % = 0.5, the 2 axes along which each player can adjust his strategy form a horizontal plane: neither can unilaterally improve by changing strategy. However, if one player moves away from the Nash equilibrium on the axis representing his strategy, he becomes vulnerable to exploitation by the other: movement along the other player’s strategy axis can improve the other player’s EV.
 

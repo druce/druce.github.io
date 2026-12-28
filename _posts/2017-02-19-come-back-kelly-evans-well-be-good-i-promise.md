@@ -118,7 +118,7 @@ Facebook and social media are the McDonald’s of social interaction. Ubiquitous
 
 The types of social interaction they favor are single-serving emo BS for ‘likes’. Extreme views. Comment wars. Trolling.
 
-Sometimes there are positive viral movements like the [Ice Bucket Challenge](https://qz.com/743231/the-ice-bucket-challenge-worked-theres-been-a-breakthrough-in-als-research/), [petitions](https://www.change.org/victories), [GoFundMes for Jo Cox and Pulse victims](http://people.com/human-interest/the-top-16-most-successful-gofundme-campaigns-of-2016/).<sup><a href="#3">3</a></sup>
+Sometimes there are positive viral movements like the [Ice Bucket Challenge](https://qz.com/743231/the-ice-bucket-challenge-worked-theres-been-a-breakthrough-in-als-research/), [petitions](https://web.archive.org/web/20170219112717/https://www.change.org/victories), [GoFundMes for Jo Cox and Pulse victims](http://people.com/human-interest/the-top-16-most-successful-gofundme-campaigns-of-2016/).<sup><a href="#3">3</a></sup>
 
 But often it’s pretty mean and nasty stuff.
 

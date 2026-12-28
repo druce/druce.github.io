@@ -15,7 +15,7 @@ categories:
 tags:
   - economics
 ---
-> *[The Paul Ryan plan](http://roadmap.republicans.budget.house.gov/issues/issue/?IssueID=8514 "house.gov") ‘Promotes saving by eliminating taxes on interest, capital gains, and dividends; also eliminates the death tax.’*
+> *[The Paul Ryan plan](https://web.archive.org/web/20120815182000/http://roadmap.republicans.budget.house.gov/issues/issue/?IssueID=8514 "house.gov") ‘Promotes saving by eliminating taxes on interest, capital gains, and dividends; also eliminates the death tax.’*
 <!--more-->
 So people like Mitt Romney, and all his heirs in perpetuity, would never pay another dime in income tax. How sweet is that? How fair is that?
 

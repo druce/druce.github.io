@@ -40,7 +40,7 @@ _ **Big winners**: Apple, Google, Amazon (Kindle and stunning cloud platform-as-
 
 _ **Google** _ huge shift with the Motorola purchase. The patent war went from a cold war to a shooting war, and munitions in the form of good patents got expensive. Google could be considered the technology leader, but Apple still wins on slickness, integration, and marketing. Android has suffered from carriers crippling it, different hardware and form factors meaning some devices were not as good as others. By integrating better and generating more revenue, they can subsidize carriers more. Are these the Droids Google is looking for?
 
-_ **Apple** _ huge transition with Jobs departure. Can they keep pulling rabbits out of the hat after Steve Jobs? Android now ships more units. New phones out shortly. Rumors of a big [TV skunk works program](http://www.dailytech.com/Source%20Apple%20to%20Enter%20TV%20Display%20Business%20Late%20This%20Year/article21967.htm) _ since they own iTunes and the iPad, could they build on Apple TV and make something that is the hub of the living room, Internet video etc.?
+_ **Apple** _ huge transition with Jobs departure. Can they keep pulling rabbits out of the hat after Steve Jobs? Android now ships more units. New phones out shortly. Rumors of a big [TV skunk works program](https://web.archive.org/web/20110901214911/http://www.dailytech.com/Source%20Apple%20to%20Enter%20TV%20Display%20Business%20Late%20This%20Year/article21967.htm) _ since they own iTunes and the iPad, could they build on Apple TV and make something that is the hub of the living room, Internet video etc.?
 
 _ **Amazon** _ [new Android-based tablet upcoming](http://techcrunch.com/2011/09/02/amazon-kindle-tablet/).
 

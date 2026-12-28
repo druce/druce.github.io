@@ -73,7 +73,7 @@ Inside every human there's a John Lennon 'Imagine all the people living life in 
 
 When you are dealing with effed-up people, say Hitler for example, you just have to fight and defeat them. There is no alternative, except a one-way trip to the showers. But when you run around thinking everyone is Hitler, and you have to do horrible stuff or it's the end of 'Western civilization', you turn into [the thing you swore was the ultimate evil.](https://www.boredpanda.com/real-life-examples-swore-to-destroy/)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/htg72vkhsmY?si=HZA0NlG4gHRSJ7gn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rAn-AWXtHv0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Hvz0TOm0zgI?si=7ZcyPo6CDWVE-8Gv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

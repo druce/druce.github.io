@@ -26,7 +26,7 @@ You must put them on the table</p>
 
 You go back Jack do it again  
 Wheel turnin’ ’round and ’round  
-_ [Steely Dan](https://www.youtube.com/watch?v=tgYuLsudaJQ)</em>
+_ [Steely Dan](https://www.youtube.com/watch?v=yCgHTmv4YU8)</em>
 
 I’m a bit of a Bitcoin skeptic. I think it’s a bubble and at some point the dancing stops and some folks get left holding a very very virtual bag. If you’re one of those who thinks the real bagholders will be the ones owning dollars in the ‘legacy financial system’ after the advent of millennial kingdom come, you can stop reading.
 

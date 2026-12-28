@@ -17,12 +17,12 @@ categories:
 <!--more-->
 **Case study #1.** _Megatrends: migration from wired to mobile unwired; broadcast & circuit switched to packet-switched Internet_.
 
-Verizon [cut a blockbuster deal with Time Warner Cable and Comcast](http://gigaom.com/broadband/verizons-spectrum-deal-with-cable-is-the-end-of-broadband-competition/), essentially sacrificing the declining fixed-line residential business to try to gain a big edge in mobile.
+Verizon [cut a blockbuster deal with Time Warner Cable and Comcast](https://web.archive.org/web/20120104144944/http://gigaom.com/broadband/verizons-spectrum-deal-with-cable-is-the-end-of-broadband-competition/), essentially sacrificing the declining fixed-line residential business to try to gain a big edge in mobile.
 
   * Verizon bought out the spectrum the cable companies had warehoused to compete in wireless.
   * The cable companies agreed to resell Verizon Wireless as part of quadruple play TV, Internet, phone and cellular deals.
   * Verizon unceremoniously dumped its partnerships with DirecTV, which it used to compete with cable quadruple plays in areas where it didn’t have a TV offering.
-  * Verizon stated they [will not ramp up FiOS beyond its 18m-customer current buildout](http://gigaom.com/broadband/verizon-cutting-wireline-directv-ties-as-it-shacks-up-with-cable/)
+  * Verizon stated they [will not ramp up FiOS beyond its 18m-customer current buildout](https://web.archive.org/web/20120109084921/http://gigaom.com/broadband/verizon-cutting-wireline-directv-ties-as-it-shacks-up-with-cable/)
 
 Why did they strike a truce?
 

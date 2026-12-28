@@ -110,7 +110,7 @@ The learning rate performs a similar function to voting in random forest, in the
 
 Gradient boosting is the current state of the art for regression and classification on traditional structured tabular data (in contrast to less structured data like image/video/natural language processing, where deep learning, *i.e.* deep neural nets are state of the art). 
 
-Gradient boosting algorithms like  [XGBoost](https://xgboost.readthedocs.io/en/latest/parameter.html), [LightGBM](https://lightgbm.readthedocs.io/en/latest/Parameters.html), and [CatBoost](https://catboost.ai/docs/concepts/python-reference_parameters-list.html) have a very large number of hyperparameters, and tuning is an important part of using them.
+Gradient boosting algorithms like  [XGBoost](https://xgboost.readthedocs.io/en/latest/parameter.html), [LightGBM](https://lightgbm.readthedocs.io/en/latest/Parameters.html), and [CatBoost](https://catboost.ai/docs/en/references/training-parameters/) have a very large number of hyperparameters, and tuning is an important part of using them.
 
 These are [the principal approaches to hyperparameter tuning](https://en.wikipedia.org/wiki/Hyperparameter_optimization):
 
@@ -144,7 +144,7 @@ Bayesian optimization starts by sampling randomly, e.g. 30 combinations, and com
 
 If good metrics are not uniformly distributed, but found close to one another in a Gaussian distribution or any distribution which we can model, then Bayesian optimization can exploit the underlying pattern, and is likely to be more efficient than grid search or naive random search.
 
-[HyperOpt](http://hyperopt.github.io/hyperopt/) is a Bayesian optimization algorithm by [James Bergstra et al.](https://conference.scipy.org/proceedings/scipy2013/pdfs/bergstra_hyperopt.pdf), see this [excellent blog post by Subir Mansukhani](https://blog.dominodatalab.com/hyperopt-bayesian-hyperparameter-optimization/).
+[HyperOpt](http://hyperopt.github.io/hyperopt/) is a Bayesian optimization algorithm by [James Bergstra et al.](https://proceedings.scipy.org/articles/Majora-8b375195-003), see this [excellent blog post by Subir Mansukhani](https://domino.ai/blog/hyperopt-bayesian-hyperparameter-optimization).
 
 [Optuna](https://optuna.org/) is a Bayesian optimization algorithm by [Takuya Akiba et al.](https://arxiv.org/abs/1907.10902), see this [excellent blog post by Crissman Loomis](https://medium.com/optuna/using-optuna-to-optimize-xgboost-hyperparameters-63bfcdfd3407).
 

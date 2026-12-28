@@ -20,7 +20,7 @@ Ah, yeah (Trust somebody) - mangling Bob Dylan*<br />
 
 >*If it is man's privilege to be independent, it is equally his duty to be inter-dependent. - Mohandas K. Gandhi*
 
-This post is motivated by this tweet from [Fred Wilson](https://twitter.com/fredwilson/status/1514564762142752768). And these two posts about limitations of blockchain from [David Rosenthal](https://blog.dshr.org/2022/0/ee380-talk.html) and [Moxie Marlinspike](https://moxie.org/2022/01/07/web3-first-impressions.html). And the recent [Insteon debacle](https://arstechnica.com/gadgets/2022/04/insteon-finally-comes-clean-about-its-sudden-smart-home-shutdown/), where a large IoT service suddenly went offline.
+This post is motivated by this tweet from [Fred Wilson](https://twitter.com/fredwilson/status/1514564762142752768). And these two posts about limitations of blockchain from [David Rosenthal](https://blog.dshr.org/2022/02/ee380-talk.html) and [Moxie Marlinspike](https://moxie.org/2022/01/07/web3-first-impressions.html). And the recent [Insteon debacle](https://arstechnica.com/gadgets/2022/04/insteon-finally-comes-clean-about-its-sudden-smart-home-shutdown/), where a large IoT service suddenly went offline.
 
 I appreciate the appeal of writing code for a Web3 ecosystem that runs on all the computing devices in the world, paying for services to run while getting paid for your own compute contribution, which is sort of the goal of Web3 and the Ethereum ecosystem. It's cool. But practically, it's never going to be the most performant way to deliver most services. 
 

@@ -15,7 +15,7 @@ categories:
 tags:
   - datascience
 ---
-> *<a href="http://en.wikipedia.org/wiki/File:Nzlottopowerball.PNG"><img title="The Lotto Powerball logo" src="/assets/2020/powerball.jpg" alt="The Lotto Powerball logo" width="355" height="200" /></a>[ROCKY HILL, Conn](http://newyork.cbslocal.com/2011/11/28/254-million-powerball-jackpot-winner-comes-forward/). &#8212; Three asset managers from Connecticut’s affluent New York suburbs claimed a $254 million Powerball jackpot on Monday off a $1 ticket.*
+> *<a href="https://web.archive.org/web/20160414115322/https://en.wikipedia.org/wiki/File:Nzlottopowerball.PNG"><img title="The Lotto Powerball logo" src="/assets/2020/powerball.jpg" alt="The Lotto Powerball logo" width="355" height="200" /></a>[ROCKY HILL, Conn](http://newyork.cbslocal.com/2011/11/28/254-million-powerball-jackpot-winner-comes-forward/). &#8212; Three asset managers from Connecticut’s affluent New York suburbs claimed a $254 million Powerball jackpot on Monday off a $1 ticket.*
 <!--more-->
 
 Lottery tickets are generally a terrible deal in terms of expected value -- the lottery pays out far less in winnings than it receives in ticket sales. It has to pay expenses and show a profit. Then the winner has to pay a big income tax bill.

@@ -73,7 +73,7 @@ The key metric in massive web farms is performance/watt. If ARM OEMs can achieve
 
 From there you might see ARM start showing up in corporate server farms, cloud infrastructure providers like Amazon AWS. Eventually, ARM CPUs with larger caches, more execution pipelines could be designed to compete with Xeon and make inroads in the largest single-server applications, like databases.
 
-It’s also worth pointing out this rumor that the next iPhone will be on an [Intel-manufactured ARM SOC](http://venturebeat.com/2015/10/16/intel-has-1000-people-working-on-chips-for-the-iphone/). That would be a huge Intel hedge against a decline in its x86 business. Dell’s purchase of EMC and [attempt to sell its PC business](http://recode.net/2015/10/12/silver-lake-explored-sale-of-dells-pc-business-ahead-of-emc-deal/) can also be seen in this light.
+It’s also worth pointing out this rumor that the next iPhone will be on an [Intel-manufactured ARM SOC](http://venturebeat.com/2015/10/16/intel-has-1000-people-working-on-chips-for-the-iphone/). That would be a huge Intel hedge against a decline in its x86 business. Dell’s purchase of EMC and [attempt to sell its PC business](https://web.archive.org/web/20151115162811/http://recode.net/2015/10/12/silver-lake-explored-sale-of-dells-pc-business-ahead-of-emc-deal/) can also be seen in this light.
 
 _3. The phone as PC_
 

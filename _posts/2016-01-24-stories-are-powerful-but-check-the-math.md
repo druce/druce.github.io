@@ -22,7 +22,7 @@ Video spoiler: If you adopt a “power pose” for 2 minutes, Amy Cuddy says it 
 
 It’s a great story, which is probably why it’s currently [the second most-viewed TED talk](https://www.ted.com/playlists/171/the_most_popular_talks_of_all).
 
-Unfortunately, the published study [study had only 42 participants](http://datacolada.org/assets/wp-content/uploads/2015/05/Carney-Cuddy-Yap-2010.pdf). And other studies [haven’t replicated the results on hormone production](http://www.slate.com/articles/health_and_science/science/2016/01/amy_cuddy_s_power_pose_research_is_the_latest_example_of_scientific_overreach.html). Andrew Gelman even uses the opprobrious term _[p-hacking](http://www.nature.com/news/scientific-method-statistical-errors-1.14700)_: data-mining to find a spectacular result.
+Unfortunately, the published study [study had only 42 participants](https://doi.org/10.1177/0956797610383437). And other studies [haven’t replicated the results on hormone production](http://www.slate.com/articles/health_and_science/science/2016/01/amy_cuddy_s_power_pose_research_is_the_latest_example_of_scientific_overreach.html). Andrew Gelman even uses the opprobrious term _[p-hacking](http://www.nature.com/news/scientific-method-statistical-errors-1.14700)_: data-mining to find a spectacular result.
 
 The curse of dimensionality: the more things you measure, the more things will significantly deviate from the median.
 

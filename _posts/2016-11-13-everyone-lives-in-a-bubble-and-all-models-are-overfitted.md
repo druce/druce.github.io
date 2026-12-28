@@ -66,7 +66,7 @@ One of the funny concepts that I think is recent in machine learning is an empha
 
 (Machine learning feels like street-fighting statistics. If it works in a well-designed out-of-sample test, use it. Throw out any opinionated model about what data looks like and where it comes from, and don’t worry about proofs or elegance.)
 
-Nate Silver gave Trump 35% and [thoroughly explained the limitations of that analysis](http://fivethirtyeight.com/features/election-update-why-clintons-position-is-worse-than-obamas/). He said Trump was within a normal polling error. Does that make him an idiot? If his probability prediction is always perfect, he’s going to be an idiot 1 election out of 3 and a genius 2 out of 3. [Others maybe not so much](http://election.princeton.edu/2016/11/06/is-99-a-reasonable-probability/). 
+Nate Silver gave Trump 35% and [thoroughly explained the limitations of that analysis](http://fivethirtyeight.com/features/election-update-why-clintons-position-is-worse-than-obamas/). He said Trump was within a normal polling error. Does that make him an idiot? If his probability prediction is always perfect, he’s going to be an idiot 1 election out of 3 and a genius 2 out of 3. [Others maybe not so much](https://web.archive.org/web/20161114185743/http://election.princeton.edu/2016/11/06/is-99-a-reasonable-probability/). 
 
 The Nate Silvers, and media, and Silicon Valley, are the guys confronting reality, creating it, with the best tools they have. Maybe they’re in a bubble, but they try to make it the most self-aware, attentive, deliberate bubble they can.
 

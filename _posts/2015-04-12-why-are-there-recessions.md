@@ -19,7 +19,7 @@ There is a season, turn, turn, turn.
 And a time to every purpose under heaven.
 The Byrds, by way of Ecclesiastes*
 <!--more-->
-Noah Smith has a good [post on recessions](http://www.bloombergview.com/articles/2015-04-10/how-sticky-prices-might-be-the-cause-of-recessions), in which he highlights the importance of sticky prices, and the academic ‘debate’ over sticky prices. I’m not sure there has really ever been a legitimate debate over [the existence of sticky prices and wages](http://econlog.econlib.org/archives/2015/04/there_is_no_sti.html). 
+Noah Smith has a good [post on recessions](https://web.archive.org/web/20150412234449/http://www.bloombergview.com/articles/2015-04-10/how-sticky-prices-might-be-the-cause-of-recessions), in which he highlights the importance of sticky prices, and the academic ‘debate’ over sticky prices. I’m not sure there has really ever been a legitimate debate over [the existence of sticky prices and wages](http://econlog.econlib.org/archives/2015/04/there_is_no_sti.html). 
 
 But his focus on a proximate cause omits an elephant in the room. Cycles are pervasive in nature and in economic activity. Why is that? What makes a process cyclical, and what makes the economy more or less prone to large cyclical swings?
 
@@ -39,7 +39,7 @@ The same dynamics apply to any system: Disturb a stable system, or organism, pop
 
 Take a pendulum. Move it a (small) distance off center. There is a force pushing it back toward the center, which is proportional to how far off center it is. The force accelerates the ball back toward the center. _Accelerates_ means it speeds up over time, which means speed responds _with a time lag_ to how far off center the pendulum is. When it gets back to the neutral position, it still has speed, and at neutral no force keeps it in the center, so it overshoots. Then the process starts back in the opposite direction.
 
-The resulting position, acceleration, and velocity of the pendulum are each described by [sine waves](http://tube.geogebra.org/student/m12004).
+The resulting position, acceleration, and velocity of the pendulum are each described by [sine waves](https://www.geogebra.org/m/12004).
 
 And _the exact same math_ describes any system with the same dynamics. A force proportional to distance from neutral back in the neutral direction, and accelerating velocity proportional to that force. It works for [springs](https://www.youtube.com/watch?v=P-Umre5Np_0), it works for some electrical circuits, it works for ocean waves. Same math always gives the exact same sine waves.
 

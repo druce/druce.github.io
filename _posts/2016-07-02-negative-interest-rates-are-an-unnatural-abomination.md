@@ -21,7 +21,7 @@ Dr. Egon Spengler: Forty years of darkness! Earthquakes, volcanoes…
 Winston Zeddemore: The dead rising from the grave!  
 Dr. Peter Venkman: Human sacrifice, dogs and cats living together… mass hysteria!  
 Mayor: All right, all right! I get the point!  
-[Ghostbusters (1984)](https://www.youtube.com/watch?v=WfVcvyxLj-s)
+[Ghostbusters (1984)](https://www.youtube.com/watch?v=-9NMt42il4Q)
 
 
 Happy 4th of July weekend! Some macro ‘blinding glimpse of the obvious’ blogging.  

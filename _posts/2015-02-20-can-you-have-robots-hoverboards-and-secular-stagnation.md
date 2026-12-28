@@ -15,7 +15,7 @@ categories:
 tags:
   - economics
 ---
-> *[Diane Coyle](http://blogs.ft.com/the-exchange/2015/01/20/diane-coyle-worry-about-robots-or-secular-stagnation-but-not-both/) says you can have either robots, or secular stagnation, but not both. In a somewhat confused tweetstorm, Marc Andreessen says [secular stagnation is BS](http://larrysummers.com/2015/01/12/response-to-marc-andreessen-on-secular-stagnation/). Larry Summers, who is one of the guys behind the secular stagnation hypothesis, [responds](http://larrysummers.com/2015/01/12/response-to-marc-andreessen-on-secular-stagnation/). But then, confusingly, [is reported to agree with Coyle](http://www.nextnewdeal.net/rortybomb/one-where-larry-summers-demolished-robots-and-skills-arguments).*
+> *[Diane Coyle](http://blogs.ft.com/the-exchange/2015/01/20/diane-coyle-worry-about-robots-or-secular-stagnation-but-not-both/) says you can have either robots, or secular stagnation, but not both. In a somewhat confused tweetstorm, Marc Andreessen says [secular stagnation is BS](https://larrysummers.com/news-item/response-to-marc-andreessen-on-secular-stagnation/). Larry Summers, who is one of the guys behind the secular stagnation hypothesis, [responds](https://larrysummers.com/news-item/response-to-marc-andreessen-on-secular-stagnation/). But then, confusingly, [is reported to agree with Coyle](https://web.archive.org/web/20150221124514/http://www.nextnewdeal.net/rortybomb/one-where-larry-summers-demolished-robots-and-skills-arguments).*
 <!--more-->
 While this is a statement one makes at one’s peril, I will say it anyway: Marc Andreessen is wrong, and it ties into his [wrongness about Piketty](http://vozag.com/marc-andreessen-pmarca-tweets-14/).
 
@@ -95,7 +95,7 @@ And in the long run, I think we’ll have to wait and see. Maybe we will find th
       <a href="http://krugman.blogs.nytimes.com/2014/03/14/notes-on-piketty-wonkish/">Paul Krugman</a>
     </li>
     <li>
-      <a href="http://larrysummers.com/2014/05/14/piketty-book-review-the-inequality-puzzle/">Larry Summers</a>
+      <a href="https://web.archive.org/web/20150531055712/http://larrysummers.com/2014/05/14/piketty-book-review-the-inequality-puzzle/">Larry Summers</a>
     </li>
   </ul>
   

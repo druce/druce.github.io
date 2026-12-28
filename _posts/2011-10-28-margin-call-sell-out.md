@@ -15,7 +15,7 @@ categories:
 tags:
   - markets
 ---
-> *[<img src="/assets/wp-content/uploads/2011/10/gal_crashes-121-220x300.jpg" alt="" title="frontpage front pageh helicopter" width="220" height="300" class="alignright size-medium wp-image-676" srcset="/assets/wp-content/uploads/2011/10/gal_crashes-121-220x300.jpg 220w, /assets/wp-content/uploads/2011/10/gal_crashes-121.jpg 367w" sizes="(max-width: 220px) 100vw, 220px" />](/assets/wp-content/uploads/2011/10/gal_crashes-121.jpg)Watched Margin Call last night on [iTunes](http://entertainment.time.com/2011/10/28/whos-scared-of-streaming-could-margin-call-upend-the-hollywood-business-model/) and woke up cranky. Here is a short list of things that it gets wrong about Wall Street.*
+> *[<img src="/assets/wp-content/uploads/2011/10/gal_crashes-121-220x300.jpg" alt="" title="frontpage front pageh helicopter" width="220" height="300" class="alignright size-medium wp-image-676" srcset="/assets/wp-content/uploads/2011/10/gal_crashes-121-220x300.jpg 220w, /assets/wp-content/uploads/2011/10/gal_crashes-121.jpg 367w" sizes="(max-width: 220px) 100vw, 220px" />](/assets/wp-content/uploads/2011/10/gal_crashes-121.jpg)Watched Margin Call last night on [iTunes](https://web.archive.org/web/20111030142831/http://entertainment.time.com/2011/10/28/whos-scared-of-streaming-could-margin-call-upend-the-hollywood-business-model/) and woke up cranky. Here is a short list of things that it gets wrong about Wall Street.*
 <!--more-->
   * Helicopters can’t land on rooftops in Manhattan, ever since the [Pan Am building](http://wirednewyork.com/forum/showthread.php?t=13814&s=1d0663d337fd01fa89929b70faf21ba6) incident. 
   * They don’t do 2am partner meetings. More likely, an emergency conference call, and an early morning meeting.

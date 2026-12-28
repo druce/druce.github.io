@@ -65,4 +65,4 @@ Ray Ozzie’s outgoing [Halloween Memo](http://ozzie.net/docs/dawn-of-a-new-day/
 
 Discussion by [Don Dodge](http://dondodge.typepad.com/the_next_big_thing/2010/10/ray-ozzies-new-day-and-my-own-vision-for-the-next-decade.html) of Google
 
-[McKinsey’s top trends](http://www.mckinseyquarterly.com/Business_Technology/BT_Strategy/Clouds_big_data_and_smart_assets_Ten_tech-enabled_business_trends_to_watch_2647?gp=1).
+[McKinsey’s top trends](https://web.archive.org/web/20110224082838/http://www.mckinseyquarterly.com/Business_Technology/BT_Strategy/Clouds_big_data_and_smart_assets_Ten_tech-enabled_business_trends_to_watch_2647?gp=1).

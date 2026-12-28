@@ -28,13 +28,13 @@ Assembling data from various sources, scrubbing and deduplicating, we built a se
 As a warmup, here are the most frequent words found in company names:
 
 <div>
-  <a href="https://plot.ly/~drucev/175/?share_key=pXBgAYfdURpgXHSDbJUiNe" target="_blank" title="most-popular" style="display: block; text-align: center;"><img src="https://plot.ly/~drucev/175.png?share_key=pXBgAYfdURpgXHSDbJUiNe" alt="most-popular" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a><br />
+  <a href="/assets/2018/fund-names-most-popular.png" target="_blank" title="most-popular" style="display: block; text-align: center;"><img src="/assets/2018/fund-names-most-popular.png" alt="most-popular" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a><br />
 </div>
 
 The most frequent bigrams or 2-word combinations: 
 
 <div>
-  <a href="https://plot.ly/~drucev/177/?share_key=fAXDiIeEu8eZAWN5eoOrJA" target="_blank" title="most-popular-bigrams" style="display: block; text-align: center;"><img src="https://plot.ly/~drucev/177.png?share_key=fAXDiIeEu8eZAWN5eoOrJA" alt="most-popular-bigrams" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a><br />
+  <a href="/assets/2018/fund-names-bigrams.png" target="_blank" title="most-popular-bigrams" style="display: block; text-align: center;"><img src="/assets/2018/fund-names-bigrams.png" alt="most-popular-bigrams" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a><br />
 </div>
 
 &nbsp;
@@ -121,7 +121,7 @@ We distinguish clusters related to countries, geographical features, animals, tr
 Plotting popular words from each cluster, and connecting words that are frequently co-located in the same firm names, we get
 
 <div>
-  <a href="https://plot.ly/~drucev/173/?share_key=ApEkePEwduzeM2RRlBrGbo" target="_blank" title="circle" style="display: block; text-align: center;"><img src="https://plot.ly/~drucev/173.png?share_key=ApEkePEwduzeM2RRlBrGbo" alt="circle" style="max-width: 100%;width: 400px;"  width="400" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a><br />
+  <a href="/assets/2018/fund-names-circle.png" target="_blank" title="circle" style="display: block; text-align: center;"><img src="/assets/2018/fund-names-circle.png" alt="circle" style="max-width: 100%;width: 400px;"  width="400" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a><br />
 </div>
 
 We can explore related words using [Google’s Embeddings Projector](http://projector.tensorflow.org/?config=http://media.streeteye.com/static/D3/fundnames_config.2.js), which generates 3D images of word relationships that look like this:

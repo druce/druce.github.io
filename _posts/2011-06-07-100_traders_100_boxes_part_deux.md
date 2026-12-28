@@ -47,9 +47,9 @@ By enumeration, our odds of winning all 4 times are 5/12, or 42% (left as an exe
 
 The key to the exercise is to observe that each trader travels along a cycle. A cycle starting at box i will find Trader i’s name on the j-th try, where j is the length of the cycle. If there are no cycles longer than n/2, everyone will always find their name. If a previous trader exposed your name, you are both on the same cycle and you will eventually hit your name. If you are on different cycles, you will never overlap with their choices.
 
-If you try this on 100 boxes, 100 traders, 50 trials, you get [approximately 31% success](http://www.statisticsblog.com/2010/07/100-prisoners-100-lines-of-code/). Given that you are risking $100,000 to win $1,000,000, it’s a good bet, and this is a good strategy (if the hedge manager distributed names randomly _ if he craftily created a big cycle you lose).
+If you try this on 100 boxes, 100 traders, 50 trials, you get [approximately 31% success](https://web.archive.org/web/20110301091625/http://www.statisticsblog.com/2010/07/100-prisoners-100-lines-of-code/). Given that you are risking $100,000 to win $1,000,000, it’s a good bet, and this is a good strategy (if the hedge manager distributed names randomly _ if he craftily created a big cycle you lose).
 
-A [more mathematical discussion here](http://www.mast.queensu.ca/~peter/inprocess/prisoners.pdf).
+A [more mathematical discussion here](https://web.archive.org/web/20110608111622/http://www.mast.queensu.ca/~peter/inprocess/prisoners.pdf).
 
 How does this relate to financial markets? People make estimates based on their experience. This looks like a random trial. It’s really not. It would be if you shuffled the deck after each trader. If something is not a random process and you model it as one, you make bad inferences. Your beta model assumes all the correlation in your portfolio captured in the beta, and the uncaptured variation cancels out. If there is hidden correlation in the errors, ie all your stocks are in the buggy-whip-related industries, then all bets are off.
 

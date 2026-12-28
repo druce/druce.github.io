@@ -36,7 +36,7 @@ tags:
 
 
 <div>
-  <a href="http://www.economist.com/node/21524951?fsrc=scn/tw/te/ar/kalscartoonjune28th">Complete madness</a>.
+  <a href="https://web.archive.org/web/20111209180204/http://www.economist.com/node/21524951?fsrc=scn%2Ftw%2Fte%2Far%2Fkalscartoonjune28th">Complete madness</a>.
 </div>
 
 

@@ -15,13 +15,13 @@ categories:
 tags:
   - tech
 ---
-> [<img src="/assets/wp-content/uploads/2015/01/download.jpg" alt="download" width="227" height="153" class="alignright size-full wp-image-3047" />](/assets/wp-content/uploads/2015/01/download.jpg)*Apple reported a [blowout iPhone 6 launch quarter](http://www.businessinsider.com/apple-q1-earnings-2015-1). In fact, reportedly [the largest quarterly profit ever reported by a public company](http://techcrunch.com/2015/01/27/apple-just-had-the-biggest-quarterly-earnings-of-any-company-ever/). I had a feeling they would blow away expectations, the iPhone 6 looks and feels great, it’s a must-have upgrade.  *
+> [<img src="/assets/wp-content/uploads/2015/01/download.jpg" alt="download" width="227" height="153" class="alignright size-full wp-image-3047" />](/assets/wp-content/uploads/2015/01/download.jpg)*Apple reported a [blowout iPhone 6 launch quarter](https://web.archive.org/web/20150128022745/http://www.businessinsider.com/apple-q1-earnings-2015-1). In fact, reportedly [the largest quarterly profit ever reported by a public company](http://techcrunch.com/2015/01/27/apple-just-had-the-biggest-quarterly-earnings-of-any-company-ever/). I had a feeling they would blow away expectations, the iPhone 6 looks and feels great, it’s a must-have upgrade.  *
 <!--more-->
 Apple now has, contra Steve Jobs, an iPhone/iPad for every size and pocketbook. Not to mention deep inroads in fast-growing economies where it’s very bling-y. _Everyone_ I know (mostly rich white NYC folks) either has one or wants one.
 
 And I’m an Android guy, cheap and tech-savvy, and I want one too! 
 
-The current crop of flagship Android devices ([Samsung Galaxy S5](http://www.samsung.com/global/microsite/galaxys5/), [Moto X](https://www.motorola.com/us/motomaker?pid=FLEXR2), [HTC One](http://www.htc.com/us/smartphones/htc-one-m8/), [OnePlus One](https://oneplus.net/)) has better specs for less money than iPhone. But they lack excitement. They’re S3’s with better specs. I want to try Apple Pay and see if it’s the future, even the Apple Watch.
+The current crop of flagship Android devices ([Samsung Galaxy S5](http://www.samsung.com/global/microsite/galaxys5/), [Moto X](https://www.motorola.com/us/motomaker?pid=FLEXR2), [HTC One](http://www.htc.com/us/smartphones/htc-one-m8/), [OnePlus One](https://www.oneplus.com/)) has better specs for less money than iPhone. But they lack excitement. They’re S3’s with better specs. I want to try Apple Pay and see if it’s the future, even the Apple Watch.
 
 I’ll probably wait for the [Samsung Galaxy S6](http://bgr.com/2015/01/21/this-is-the-samsung-galaxy-s6-unpacked/) in the spring. The specs are nuts and the wireless charging is cool. I _really_ like being able to take out the SD card and battery. And I _really_ like the idea of a phone where if I lose it, I can probably replace it pretty cheap on Ebay. 
 

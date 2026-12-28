@@ -23,11 +23,11 @@ tags:
   
 First, a few numbers:
 
-  * Size of US advertising market: [$130b](http://kantarmediana.com/intelligence/press/us-advertising-expenditures-increased-65-percent-2010 "US advertising market"), or ~1% of GDP (back of envelope numbers _ includes Internet display only)
+  * Size of US advertising market: [$130b](https://web.archive.org/web/20120210192828/http://kantarmediana.com/intelligence/press/us-advertising-expenditures-increased-65-percent-2010 "US advertising market"), or ~1% of GDP (back of envelope numbers _ includes Internet display only)
   * Google US revenues: [$17.5b](http://investor.google.com/pdf/20111231_google_10K.pdf "Google 10K")
   * Google global revenues: $38b
   * Size of US GDP vs. global GDP: 25%
-  * Google valuation: [$155b](http://finance.yahoo.com/q/ks?s=goog "Yahoo! Finance") (excludes cash _ enterprise value)
+  * Google valuation: [$155b](https://web.archive.org/web/20120204034142/http://finance.yahoo.com/q/ks?s=GOOG "Yahoo! Finance") (excludes cash _ enterprise value)
 
 For starters, the idea of a Facebook, with about 1/4 of the revenues and 1/10 the profits, being worth 2/3 of a Google is, on the face of it, [laughable](http://www.ritholtz.com/blog/2012/02/whos-a-daily-facebook-user-anyone-who-clicks-like/ "Ritholtz.com").
 
@@ -42,7 +42,7 @@ But Google has picked up some baggage. It has had privacy run-ins with authoriti
 
 And now Facebook comes along. They have their own ad network, mobile apps, messaging. And they know even more about you: your personal life, who you associate with, and how. And they are very sticky in terms of getting users to visit every day and spend lots of time and look at lots of ads.
 
-The key thing to understand is that these are not search or social networking or messaging companies. They are ad networks. And  [Facebook can target ads better than Google](http://jeffmatthewsisnotmakingthisup.blogspot.com/2012/01/is-facebook-killing-google-no-but.html "Jeff Matthews Is Not Making This Up"). A wedding photographer can target Minneapolis women who recently became engaged. That means… they can charge more for ads. If Facebook gets better rates, all the advertising partner media sites for AdWords and display will be better off on Facebook’s network. And Facebook will disrupt Google’s business. And when I die, all my friends and family will get helpful ads for undertakers and florists.
+The key thing to understand is that these are not search or social networking or messaging companies. They are ad networks. And  [Facebook can target ads better than Google](https://web.archive.org/web/20120202094439/http://jeffmatthewsisnotmakingthisup.blogspot.com/2012/01/is-facebook-killing-google-no-but.html "Jeff Matthews Is Not Making This Up"). A wedding photographer can target Minneapolis women who recently became engaged. That means… they can charge more for ads. If Facebook gets better rates, all the advertising partner media sites for AdWords and display will be better off on Facebook’s network. And Facebook will disrupt Google’s business. And when I die, all my friends and family will get helpful ads for undertakers and florists.
 
 If Google doesn’t start collecting a similar level of personal information about their users, and delivering a similar level of targeting, their entire business model is in trouble. People are spending more time in social, discovering web sites via social instead of search. Hence, the big push for Google Plus.
 

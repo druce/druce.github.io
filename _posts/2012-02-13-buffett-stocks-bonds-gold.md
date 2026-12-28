@@ -21,7 +21,7 @@ tags:
   
 As Buffett argues, stocks are riskier, but you have a decent yield, an option on economic upside, and a built-in inflation hedge. But, as ‘Kid Dynamite’ points out, that’s only IF, like Buffett, you can avoid overpaying, and hold long term undeterred by volatility, which is a lot harder than it looks.
 
-Bonds look [absolutely terrible](http://www.cbsnews.com/8301-505123_162-57373079/jeremy-granthams-investing-strategies-for-2012) right now. Despite a great run since 1982, they don’t always add value over the long run in a traditional mean-variance framework. In these [efficient frontiers](/2012/01/are-long-term-asset-class-relationships-stable/), note that they often fall below the line between bills and stocks, and that they are part of many, but not all portfolios on the transition map. 
+Bonds look [absolutely terrible](https://web.archive.org/web/20120214073703/http://www.cbsnews.com/8301-505123_162-57373079/jeremy-granthams-investing-strategies-for-2012/) right now. Despite a great run since 1982, they don’t always add value over the long run in a traditional mean-variance framework. In these [efficient frontiers](/2012/01/are-long-term-asset-class-relationships-stable/), note that they often fall below the line between bills and stocks, and that they are part of many, but not all portfolios on the transition map. 
 
 Looking at historical mean-variance is likely far too kind relative to what you can expect from bonds going forward. 
 
